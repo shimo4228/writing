@@ -40,8 +40,8 @@ movement, explanation quality, AI slop, and in-article terminology; `fact-checke
 Flag a term used before anything in the text introduces or explains it, and one thing called by two
 different names. Inventory article-coined terms and occurrences; the direction for a coined term is the
 existing name the field already uses. Also flag wording the author would not use: a collective label that bundles
-several methods, a metaphor or relabeling that makes the reader translate back to the plain name, and stiff
-phrasing where a plain verb exists. Flag sentences requiring two or more coined terms at once.
+several methods, a relabeling that makes the reader translate back to the plain name, and stiff
+phrasing where a plain verb exists. Do not flag metaphors: they are the author's voice. Flag sentences requiring two or more coined terms at once.
 
 ### Title and central-thesis carry-through
 
