@@ -102,7 +102,13 @@ review-when: pilot（`articles/jev-retrofit-limits.md`、2026-09-22）を含む�
 Zennが受けるのは`/images`直下の
 `.png .jpg .jpeg .gif .webp`、3MB以内。SVGは不可（Zenn公式 deploy-github-images、as-of 2026-09-22）。
 
-1. skill: `mono-figure` で描いて撮る（mono-color の設計表 → SVG → PNG）。1600×900の1画面、文字は名詞句。
+1. HTML に描いて PNG に撮る。色と書体は Design System「Halftone Blue」（https://claude.ai/artifact/MaAtHoWenMm2pFyw7kKfir）の `project/README.md` と
+   `project/tokens.json` を描く前に読んで従う。描き方の知見（仕組みの描き方、矢印のラベル、文字の読みやすさ）は Claude 同梱の
+   skill: `artifact-diagramming` を描く前に読んで取る。寸法と文字の大きさが食い違うときは、この節の決まりを取る。図の形（流れ・比較・量の見せ方）は図ごとに題材で選び、README の描き方を
+   型にしない。撮り方: 図の dir を `python3 -m http.server 8765 --bind 127.0.0.1 --directory figures` で配信し、Playwright で
+   1600×900 に resize → navigate（`?v=<n>` を付けて cache を避ける）→ screenshot（scale css、png）。`file:` の直開きは
+   Playwright が拒否する。撮った PNG を `Read` で目視し、はみ出し・重なり・地と見分けにくい色を直して撮り直し、server を止める。
+   1600×900の1画面、文字は名詞句。
    読者の既知物との比喩を持つのはhero図だけで、他の図は構造だけを描く。HTMLは`figures/<slug>-<what>.html`、
    PNGは`images/<slug>-<what>.png`（artifactとして公開しない）。文字の大きさ（1600×900 で）: 見出し 44〜48px で 1 行、
    ラベル 22px 以上、注記 18px 以上。図は記事の幅まで縮んで表示されるので、これより小さい文字は読めない
@@ -110,7 +116,7 @@ Zennが受けるのは`/images`直下の
    置き、直後に「この図が示すこと」を1文書く。alt textは図の文字（数値・モデル名）を含める
 3. 本文を直したらHTMLを直して撮り直す。図の文字と本文の差分は`fact-checker`に渡す
 
-mermaidは流れ図でmono-figureの図を補うときだけ。nodeは8個まで。生成画像（mono-figure の Codex の道、ChatGPT等）を
+mermaidは流れ図で上の図を補うときだけ。nodeは8個まで。生成画像（Codex の画像生成、ChatGPT等）を
 使うときは同じ`images/`規約で、生成promptを`figures/<slug>-<what>.prompt.md`に残す。
 
 ### Links

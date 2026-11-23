@@ -1,6 +1,6 @@
 ---
 name: cover-art
-description: "記事の見出し画像（カバー）の生成プロンプトを作り、できた画像を点検する。『見出し画像を作って』『カバー画像』で使う。図は mono-figure、題とサムネの文字は headline-craft。"
+description: "記事の見出し画像（カバー）の生成プロンプトを作り、できた画像を点検する。『見出し画像を作って』『カバー画像』で使う。図は zenn-format の Figures と writing-ecosystem の essay-figures.md、題とサムネの文字は headline-craft。"
 user-invocable: true
 origin: shimo4228
 ---
