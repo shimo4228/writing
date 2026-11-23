@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Under square scoring the expected penalty is smallest at the 70% you think; under absolute-value scoring it is smallest at a flat 100%">
 <rect width="1200" height="1200" fill="#FBF8EF"/>
-<text x="60" y="70" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
-<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="46" fill="#1A1A1A">The shape of scoring decides what pays to say</text>
-<text x="60" y="250" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">For someone who truly thinks 70% chance of rain</text>
+<text x="60" y="70" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
+<text x="60" y="186" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-weight="bold" font-size="46" fill="#1A1A1A">The shape of scoring decides what pays to say</text>
+<text x="60" y="250" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">For someone who truly thinks 70% chance of rain</text>
 <!-- axes -->
 <line x1="200" y1="340" x2="200" y2="980" stroke="#1A1A1A" stroke-width="5"/>
 <line x1="200" y1="980" x2="1120" y2="980" stroke="#1A1A1A" stroke-width="5"/>
-<text x="60" y="320" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Expected penalty (smaller pays)</text>
-<g font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A" text-anchor="middle">
+<text x="60" y="320" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Expected penalty (smaller pays)</text>
+<g font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A" text-anchor="middle">
 <line x1="560" y1="980" x2="560" y2="1000" stroke="#1A1A1A" stroke-width="5"/>
 <line x1="1100" y1="980" x2="1100" y2="1000" stroke="#1A1A1A" stroke-width="5"/>
 <line x1="200" y1="980" x2="200" y2="1000" stroke="#1A1A1A" stroke-width="5"/>
@@ -18,18 +18,18 @@
 </g>
 <!-- absolute -->
 <polyline points="200.0,455.0 1100.0,755.0" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-dasharray="18 12"/>
-<text x="308" y="425" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">Absolute-value scoring</text>
-<text x="1100" y="485" text-anchor="end" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Smallest at a flat 100%</text>
+<text x="308" y="425" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">Absolute-value scoring</text>
+<text x="1100" y="485" text-anchor="end" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Smallest at a flat 100%</text>
 <circle cx="560.0" cy="575.0" r="12" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
-<text x="516" y="589" text-anchor="end" font-family="'IBM Plex Mono', Menlo, 'IBM Plex Sans JP', monospace" font-weight="bold" font-size="36" fill="#1A1A1A">0.42</text>
+<text x="536" y="589" text-anchor="end" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">0.42</text>
 <!-- squared -->
 <polyline points="200.0,830.0 218.0,835.9 236.0,841.4 254.0,846.6 272.0,851.6 290.0,856.2 308.0,860.6 326.0,864.6 344.0,868.4 362.0,871.9 380.0,875.0 398.0,877.9 416.0,880.4 434.0,882.6 452.0,884.6 470.0,886.2 488.0,887.6 506.0,888.6 524.0,889.4 542.0,889.9 560.0,890.0 578.0,889.8 596.0,889.4 614.0,888.7 632.0,887.6 650.0,886.2 668.0,884.6 686.0,882.6 704.0,880.4 722.0,877.8 740.0,875.0 758.0,871.8 776.0,868.4 794.0,864.6 812.0,860.6 830.0,856.2 848.0,851.6 866.0,846.6 884.0,841.4 902.0,835.9 920.0,830.0 938.0,823.9 956.0,817.4 974.0,810.6 992.0,803.6 1010.0,796.2 1028.0,788.6 1046.0,780.6 1064.0,772.4 1082.0,763.8 1100.0,755.0" fill="none" stroke="#058CB8" stroke-width="7"/>
-<text x="236" y="690" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="42" fill="#046F92">Square scoring</text>
-<text x="236" y="745" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">Smallest at the 70% you think</text>
+<text x="236" y="690" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="42" fill="#046F92">Square scoring</text>
+<text x="236" y="745" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">Smallest at the 70% you think</text>
 <circle cx="560.0" cy="890.0" r="16" fill="#058CB8"/>
-<text x="530" y="945" text-anchor="end" font-family="'IBM Plex Mono', Menlo, 'IBM Plex Sans JP', monospace" font-weight="bold" font-size="36" fill="#046F92">0.21</text>
+<text x="530" y="945" text-anchor="end" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">0.21</text>
 <!-- shared end -->
 <circle cx="1100.0" cy="755.0" r="14" fill="#1A1A1A"/>
-<text x="1100" y="722" text-anchor="middle" font-family="'IBM Plex Mono', Menlo, 'IBM Plex Sans JP', monospace" font-weight="bold" font-size="36" fill="#1A1A1A">0.30</text>
+<text x="1100" y="722" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">0.30</text>
 <!-- callouts -->
 </svg>

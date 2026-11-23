@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="b を世界と取り違えていると外れは b に戻らず、b がモデルだと見えていると外れが b を直す手がかりになる（この文章の読み）">
 <rect width="1200" height="1200" fill="#FBF8EF"/>
-<text x="60" y="96" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8">智慧と執着の手放しを、天気予報の採点から読み直す</text>
-<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">外れが、信念に戻るかどうか</text>
-<text x="60" y="300" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">b を世界と取り違えている</text>
+<text x="60" y="96" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8">智慧と執着の手放しを、天気予報の採点から読み直す</text>
+<text x="60" y="186" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">外れが、信念に戻るかどうか</text>
+<text x="60" y="300" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">b を世界と取り違えている</text>
 <rect x="60" y="340" width="240" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
-<text x="180" y="415" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">信念 b</text>
+<text x="180" y="415" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">信念 b</text>
 <rect x="840" y="340" width="300" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
-<text x="990" y="415" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">外れの結果</text>
+<text x="990" y="415" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">外れの結果</text>
 <line x1="300" y1="400" x2="810" y2="400" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="838,400 806,382 806,418" fill="#1A1A1A"/>
-<text x="570" y="380" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">予報</text>
+<text x="570" y="380" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">予報</text>
 <polyline points="990,460 990,530 640,530" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-dasharray="14 10"/>
 <line x1="590" y1="505" x2="640" y2="555" stroke="#1A1A1A" stroke-width="5"/>
 <line x1="590" y1="555" x2="640" y2="505" stroke="#1A1A1A" stroke-width="5"/>
-<text x="1140" y="590" text-anchor="end" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">「たまたまだ」と片づける</text>
-<text x="180" y="520" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">b は動かない</text>
-<text x="60" y="700" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">見道：b がモデルだと見えている</text>
+<text x="1140" y="590" text-anchor="end" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">「たまたまだ」と片づける</text>
+<text x="180" y="520" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">b は動かない</text>
+<text x="60" y="700" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">見道：b がモデルだと見えている</text>
 <rect x="60" y="740" width="240" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
-<text x="180" y="815" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">信念 b</text>
+<text x="180" y="815" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">信念 b</text>
 <rect x="840" y="740" width="300" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
-<text x="990" y="815" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">外れの結果</text>
+<text x="990" y="815" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">外れの結果</text>
 <line x1="300" y1="800" x2="810" y2="800" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="838,800 806,782 806,818" fill="#1A1A1A"/>
-<text x="570" y="780" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">予報</text>
+<text x="570" y="780" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">予報</text>
 <polyline points="990,860 990,930 180,930 180,892" fill="none" stroke="#058CB8" stroke-width="7"/>
 <polygon points="180,864 160,898 200,898" fill="#058CB8"/>
-<text x="585" y="985" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="38" fill="#046F92">b を直す手がかりになる</text>
-<text x="60" y="1100" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">修道：b を少しずつ p に寄せていく</text>
-<text x="1140" y="1160" text-anchor="end" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">この文章の読み</text>
+<text x="585" y="985" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="38" fill="#046F92">b を直す手がかりになる</text>
+<text x="60" y="1100" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">修道：b を少しずつ p に寄せていく</text>
+<text x="1140" y="1160" text-anchor="end" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">この文章の読み</text>
 </svg>

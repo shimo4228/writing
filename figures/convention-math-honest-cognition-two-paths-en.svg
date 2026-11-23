@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="There are two routes to reducing surprise: bringing belief into line with the world, and acting on the world so it matches the prediction. The overshoot of the second is read as attachment (this essay’s interpretation)">
 <rect width="1200" height="1200" fill="#FBF8EF"/>
-<g font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500">
+<g font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500">
 <text x="60" y="70" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
-<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">Two routes to reducing surprise</text>
+<text x="60" y="186" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">Two routes to reducing surprise</text>
 
 <!-- nodes -->
 <rect x="60" y="440" width="240" height="220" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>

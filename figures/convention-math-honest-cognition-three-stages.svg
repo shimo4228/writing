@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="三つの段階のうち、人の選択がいちばん大きく入るのは何を得とするかを決める段階">
 <rect width="1200" height="1200" fill="#FBF8EF"/>
-<text x="60" y="96" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8">智慧と執着の手放しを、天気予報の採点から読み直す</text>
-<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">三つの段階と、人の選択の入り所</text>
-<text x="985" y="285" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">人の選択</text>
+<text x="60" y="96" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8">智慧と執着の手放しを、天気予報の採点から読み直す</text>
+<text x="60" y="186" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-weight="bold" font-size="60" fill="#1A1A1A">三つの段階と、人の選択の入り所</text>
+<text x="985" y="285" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">人の選択</text>
 <rect x="60" y="310" width="1080" height="210" fill="#DBEAE8" stroke="#058CB8" stroke-width="7"/>
-<text x="100" y="380" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">① 何を得とするか</text>
-<text x="100" y="435" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">思っているとおりに言うのが得</text>
-<text x="100" y="490" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">人の選択</text>
+<text x="100" y="380" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">① 何を得とするか</text>
+<text x="100" y="435" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">思っているとおりに言うのが得</text>
+<text x="100" y="490" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">人の選択</text>
 <circle cx="880" cy="355" r="12" fill="#058CB8"/>
 <circle cx="880" cy="385" r="12" fill="#058CB8"/>
 <circle cx="880" cy="415" r="12" fill="#058CB8"/>
@@ -48,9 +48,9 @@
 <circle cx="1090" cy="445" r="12" fill="#058CB8"/>
 <circle cx="1090" cy="475" r="12" fill="#058CB8"/>
 <rect x="60" y="580" width="1080" height="210" fill="#F3EEE1"/>
-<text x="100" y="650" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">② 採点の形</text>
-<text x="100" y="705" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">二乗・対数</text>
-<text x="100" y="760" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">数学（使い分けに目的と慣習）</text>
+<text x="100" y="650" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">② 採点の形</text>
+<text x="100" y="705" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">二乗・対数</text>
+<text x="100" y="760" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">数学（使い分けに目的と慣習）</text>
 <circle cx="880" cy="625" r="5" fill="#1A1A1A"/>
 <circle cx="880" cy="655" r="5" fill="#1A1A1A"/>
 <circle cx="880" cy="685" r="5" fill="#1A1A1A"/>
@@ -92,12 +92,12 @@
 <circle cx="1090" cy="715" r="5" fill="#1A1A1A"/>
 <circle cx="1090" cy="745" r="5" fill="#1A1A1A"/>
 <rect x="60" y="850" width="1080" height="160" fill="#F3EEE1"/>
-<text x="100" y="920" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">③ 世界が前提に合うか</text>
-<text x="100" y="975" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">経験で確かめる</text>
+<text x="100" y="920" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">③ 世界が前提に合うか</text>
+<text x="100" y="975" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">経験で確かめる</text>
 <circle cx="880" cy="975" r="5" fill="#1A1A1A"/><circle cx="940" cy="975" r="5" fill="#1A1A1A"/><circle cx="1000" cy="975" r="5" fill="#1A1A1A"/><circle cx="1060" cy="975" r="5" fill="#1A1A1A"/>
 <line x1="140" y1="524" x2="140" y2="558" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="126,556 154,556 140,578" fill="#1A1A1A"/>
-<text x="175" y="564" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">条件として課す</text>
+<text x="175" y="564" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">条件として課す</text>
 <line x1="140" y1="794" x2="140" y2="828" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="126,826 154,826 140,848" fill="#1A1A1A"/>
 </svg>

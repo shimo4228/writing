@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Of the three stages, human choice enters most at the stage of deciding what should pay">
 <rect width="1200" height="1200" fill="#FBF8EF"/>
-<text x="60" y="70" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
-<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="46" fill="#1A1A1A">Three stages, and where human choice enters</text>
-<text x="985" y="285" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Human choice</text>
+<text x="60" y="70" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
+<text x="60" y="186" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-weight="bold" font-size="46" fill="#1A1A1A">Three stages, and where human choice enters</text>
+<text x="985" y="285" text-anchor="middle" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Human choice</text>
 <rect x="60" y="310" width="1080" height="210" fill="#DBEAE8" stroke="#058CB8" stroke-width="7"/>
-<text x="100" y="380" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">① Deciding what should pay</text>
-<text x="100" y="435" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Saying what you think pays</text>
-<text x="100" y="490" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">Human choice</text>
+<text x="100" y="380" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">① Deciding what should pay</text>
+<text x="100" y="435" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Saying what you think pays</text>
+<text x="100" y="490" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">Human choice</text>
 <circle cx="880" cy="355" r="12" fill="#058CB8"/>
 <circle cx="880" cy="385" r="12" fill="#058CB8"/>
 <circle cx="880" cy="415" r="12" fill="#058CB8"/>
@@ -48,9 +48,9 @@
 <circle cx="1090" cy="445" r="12" fill="#058CB8"/>
 <circle cx="1090" cy="475" r="12" fill="#058CB8"/>
 <rect x="60" y="580" width="1080" height="210" fill="#F3EEE1"/>
-<text x="100" y="650" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">② The shape of scoring</text>
-<text x="100" y="705" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Square, logarithmic</text>
-<text x="100" y="760" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Mathematics (goals and custom pick one)</text>
+<text x="100" y="650" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">② The shape of scoring</text>
+<text x="100" y="705" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Square, logarithmic</text>
+<text x="100" y="760" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Mathematics (goals and custom pick one)</text>
 <circle cx="880" cy="625" r="5" fill="#1A1A1A"/>
 <circle cx="880" cy="655" r="5" fill="#1A1A1A"/>
 <circle cx="880" cy="685" r="5" fill="#1A1A1A"/>
@@ -92,12 +92,12 @@
 <circle cx="1090" cy="715" r="5" fill="#1A1A1A"/>
 <circle cx="1090" cy="745" r="5" fill="#1A1A1A"/>
 <rect x="60" y="850" width="1080" height="160" fill="#F3EEE1"/>
-<text x="100" y="920" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">③ Does the world fit the assumptions?</text>
-<text x="100" y="975" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Checked by experience</text>
+<text x="100" y="920" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">③ Does the world fit the assumptions?</text>
+<text x="100" y="975" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Checked by experience</text>
 <circle cx="880" cy="975" r="5" fill="#1A1A1A"/><circle cx="940" cy="975" r="5" fill="#1A1A1A"/><circle cx="1000" cy="975" r="5" fill="#1A1A1A"/><circle cx="1060" cy="975" r="5" fill="#1A1A1A"/>
 <line x1="140" y1="524" x2="140" y2="558" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="126,556 154,556 140,578" fill="#1A1A1A"/>
-<text x="175" y="564" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Imposed as a condition</text>
+<text x="175" y="564" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Imposed as a condition</text>
 <line x1="140" y1="794" x2="140" y2="828" stroke="#1A1A1A" stroke-width="5"/>
 <polygon points="126,826 154,826 140,848" fill="#1A1A1A"/>
 </svg>
