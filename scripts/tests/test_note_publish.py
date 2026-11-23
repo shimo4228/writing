@@ -161,3 +161,11 @@ def test_table_becomes_bullet_list_with_headers(tmp_path):
     assert '<strong>列A</strong>: <strong>あ</strong> / <strong>列B</strong>: い' in html
     assert '<a href="https://e.example">え</a>' in html
     assert verify(manifest, html)['ok']
+
+
+def test_math_becomes_note_tex_markers():
+    from note_publish import render
+    html = render('a $-\\log p$ b\n\n$$\np(1 - p) + (b - p)^2\n$$\n')
+    assert '$${-\\log p}$$' in html
+    paragraph = html[html.index('<p>$$'):]
+    assert paragraph.split('</p>')[0].replace('\n', '') == '<p>$$<br />p(1 - p) + (b - p)^2<br />$$'

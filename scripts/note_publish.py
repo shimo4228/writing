@@ -119,11 +119,27 @@ def render(body):
 
     def convert(value):
         if isinstance(value, list):
-            return [convert(item) for item in value]
+            result = []
+            for item in value:
+                converted = convert(item)
+                # display math expands into several inlines inside its paragraph
+                if isinstance(item, dict) and isinstance(converted, list):
+                    result.extend(converted)
+                else:
+                    result.append(converted)
+            return result
         if not isinstance(value, dict):
             return value
         if value.get('t') == 'Table':
             return convert(table_to_list(value['c']))
+        if value.get('t') == 'Math':
+            # note renders TeX from text markers: inline $${...}$$, and a display
+            # paragraph whose first and last lines are $$ (help article 4410665086873).
+            kind, tex = value['c'][0]['t'], value['c'][1].strip()
+            if kind == 'InlineMath':
+                return {'t': 'Str', 'c': '$${' + tex + '}$$'}
+            return [{'t': 'Str', 'c': '$$'}, {'t': 'LineBreak'}, {'t': 'Str', 'c': tex},
+                    {'t': 'LineBreak'}, {'t': 'Str', 'c': '$$'}]
         if value.get('t') == 'Note':
             number = len(notes) + 1
             notes.append(value['c'])
