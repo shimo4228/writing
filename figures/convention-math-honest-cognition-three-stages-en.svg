@@ -1,23 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
-<defs>
-<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#242321"/></marker>
-<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C65F38"/></marker>
-</defs>
-<rect width="1200" height="1200" fill="#FAFAF7"/>
-<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">Wisdom and Letting Go, Seen Through Forecast Scoring</text>
-<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#242321">Choice, math, and experience</text>
-<rect x="60" y="250" width="1080" height="220" rx="16" fill="#FAFAF7" stroke="#C65F38" stroke-width="7"/>
-<text x="110" y="340" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="48" fill="#242321">What should pay</text>
-<text x="110" y="415" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="42" fill="#C65F38">People choose</text>
-<text x="1100" y="340" text-anchor="end" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#242321">Side of belief</text>
-<rect x="60" y="560" width="1080" height="220" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
-<text x="110" y="650" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="48" fill="#242321">Shape of the scoring</text>
-<text x="110" y="725" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#242321">Settled by math (which to use: goals, custom)</text>
-<rect x="60" y="870" width="1080" height="220" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
-<text x="110" y="960" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="48" fill="#242321">Does the world fit the assumptions?</text>
-<text x="110" y="1035" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#242321">Checked by experience</text>
-<text x="1100" y="1035" text-anchor="end" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#242321">Side of the world</text>
-<line x1="600" y1="478" x2="600" y2="552" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
-<line x1="600" y1="788" x2="600" y2="862" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
-<text x="600" y="1160" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="40" fill="#C65F38">Human choice enters most at the first stage</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Of the three stages, human choice enters most at the stage of deciding what should pay">
+<rect width="1200" height="1200" fill="#FBF8EF"/>
+<text x="60" y="70" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
+<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="46" fill="#1A1A1A">Three stages, and where human choice enters</text>
+<text x="985" y="285" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Human choice</text>
+<rect x="60" y="310" width="1080" height="210" fill="#DBEAE8" stroke="#058CB8" stroke-width="7"/>
+<text x="100" y="380" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">① Deciding what should pay</text>
+<text x="100" y="435" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Saying what you think pays</text>
+<text x="100" y="490" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="36" fill="#046F92">Human choice</text>
+<circle cx="880" cy="355" r="12" fill="#058CB8"/>
+<circle cx="880" cy="385" r="12" fill="#058CB8"/>
+<circle cx="880" cy="415" r="12" fill="#058CB8"/>
+<circle cx="880" cy="445" r="12" fill="#058CB8"/>
+<circle cx="880" cy="475" r="12" fill="#058CB8"/>
+<circle cx="910" cy="355" r="12" fill="#058CB8"/>
+<circle cx="910" cy="385" r="12" fill="#058CB8"/>
+<circle cx="910" cy="415" r="12" fill="#058CB8"/>
+<circle cx="910" cy="445" r="12" fill="#058CB8"/>
+<circle cx="910" cy="475" r="12" fill="#058CB8"/>
+<circle cx="940" cy="355" r="12" fill="#058CB8"/>
+<circle cx="940" cy="385" r="12" fill="#058CB8"/>
+<circle cx="940" cy="415" r="12" fill="#058CB8"/>
+<circle cx="940" cy="445" r="12" fill="#058CB8"/>
+<circle cx="940" cy="475" r="12" fill="#058CB8"/>
+<circle cx="970" cy="355" r="12" fill="#058CB8"/>
+<circle cx="970" cy="385" r="12" fill="#058CB8"/>
+<circle cx="970" cy="415" r="12" fill="#058CB8"/>
+<circle cx="970" cy="445" r="12" fill="#058CB8"/>
+<circle cx="970" cy="475" r="12" fill="#058CB8"/>
+<circle cx="1000" cy="355" r="12" fill="#058CB8"/>
+<circle cx="1000" cy="385" r="12" fill="#058CB8"/>
+<circle cx="1000" cy="415" r="12" fill="#058CB8"/>
+<circle cx="1000" cy="445" r="12" fill="#058CB8"/>
+<circle cx="1000" cy="475" r="12" fill="#058CB8"/>
+<circle cx="1030" cy="355" r="12" fill="#058CB8"/>
+<circle cx="1030" cy="385" r="12" fill="#058CB8"/>
+<circle cx="1030" cy="415" r="12" fill="#058CB8"/>
+<circle cx="1030" cy="445" r="12" fill="#058CB8"/>
+<circle cx="1030" cy="475" r="12" fill="#058CB8"/>
+<circle cx="1060" cy="355" r="12" fill="#058CB8"/>
+<circle cx="1060" cy="385" r="12" fill="#058CB8"/>
+<circle cx="1060" cy="415" r="12" fill="#058CB8"/>
+<circle cx="1060" cy="445" r="12" fill="#058CB8"/>
+<circle cx="1060" cy="475" r="12" fill="#058CB8"/>
+<circle cx="1090" cy="355" r="12" fill="#058CB8"/>
+<circle cx="1090" cy="385" r="12" fill="#058CB8"/>
+<circle cx="1090" cy="415" r="12" fill="#058CB8"/>
+<circle cx="1090" cy="445" r="12" fill="#058CB8"/>
+<circle cx="1090" cy="475" r="12" fill="#058CB8"/>
+<rect x="60" y="580" width="1080" height="210" fill="#F3EEE1"/>
+<text x="100" y="650" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">② The shape of scoring</text>
+<text x="100" y="705" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">Square, logarithmic</text>
+<text x="100" y="760" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Mathematics (goals and custom pick one)</text>
+<circle cx="880" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="880" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="880" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="880" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="880" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="910" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="910" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="910" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="910" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="910" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="940" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="940" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="940" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="940" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="940" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="970" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="970" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="970" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="970" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="970" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="1000" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="1000" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="1000" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="1000" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="1000" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="1030" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="1030" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="1030" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="1030" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="1030" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="1060" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="1060" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="1060" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="1060" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="1060" cy="745" r="5" fill="#1A1A1A"/>
+<circle cx="1090" cy="625" r="5" fill="#1A1A1A"/>
+<circle cx="1090" cy="655" r="5" fill="#1A1A1A"/>
+<circle cx="1090" cy="685" r="5" fill="#1A1A1A"/>
+<circle cx="1090" cy="715" r="5" fill="#1A1A1A"/>
+<circle cx="1090" cy="745" r="5" fill="#1A1A1A"/>
+<rect x="60" y="850" width="1080" height="160" fill="#F3EEE1"/>
+<text x="100" y="920" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="44" fill="#1A1A1A">③ Does the world fit the assumptions?</text>
+<text x="100" y="975" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Checked by experience</text>
+<circle cx="880" cy="975" r="5" fill="#1A1A1A"/><circle cx="940" cy="975" r="5" fill="#1A1A1A"/><circle cx="1000" cy="975" r="5" fill="#1A1A1A"/><circle cx="1060" cy="975" r="5" fill="#1A1A1A"/>
+<line x1="140" y1="524" x2="140" y2="558" stroke="#1A1A1A" stroke-width="5"/>
+<polygon points="126,556 154,556 140,578" fill="#1A1A1A"/>
+<text x="175" y="564" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Imposed as a condition</text>
+<line x1="140" y1="794" x2="140" y2="828" stroke="#1A1A1A" stroke-width="5"/>
+<polygon points="126,826 154,826 140,848" fill="#1A1A1A"/>
 </svg>

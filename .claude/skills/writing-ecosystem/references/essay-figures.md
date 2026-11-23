@@ -26,7 +26,9 @@ note / Substack のエッセイと、研究リポジトリの論考に入れる�
 - いちばん小さい文字でも 36px 以上、箱の中の文字は 42px 以上（英語で幅が足りないときは 36px まで）。線は 5px、
   強調の線は 7px、左右の余白は 60px。図は記事の幅（600〜730px）まで縮んで表示されるので、これより細い字と線は読めない
 - 図の中の文字は、題を除いて日本語でおよそ 60 字、英語でおよそ 30 語まで。入りきらなければ仕組みの芯でない言葉を削る
-- 書体は Noto Sans CJK JP と Noto Serif CJK JP。太さは `font-weight="500"` を基本にし、図の題、小見出し、図の中の強調の色の
+- 書体は Halftone Blue の `tokens.json` の `type.families` の値を、そのまま `font-family` に写す（題と小見出しは `serif`、ラベルは
+  `sans`、数字と式は `mono`）。書体名をこのファイルに書き写さない。`rsvg-convert` はリストを前から試すので、手元に無い書体は
+  リストの次の書体で描かれる。太さは `font-weight="500"` を基本にし、図の題、小見出し、図の中の強調の色の
   文字は `bold`。上の小さな記事の題は 500 のまま
 - 図の中の読む順（上から下、左から右）は、その仕組みを言葉で説明するときの順（原因から結果、前提から帰結）で、
   本文の説明の順と合わせる
@@ -48,7 +50,7 @@ rsvg-convert -w 1200 figures/<slug>-<what>.svg -o images/<slug>-<what>.png
 
 - できた PNG を Read で開き、文字の化け、欠け、はみ出し、重なりが無いか、読む順が説明の順になっているかを見て、
   あれば SVG を直して回し直す
-- 道具は `rsvg-convert`（Homebrew の `librsvg`）、書体は Noto Sans / Serif CJK JP
+- 道具は `rsvg-convert`（Homebrew の `librsvg`）
 - 旧版の図（2026-11-15〜11-20）は `scripts/animate_figure.py` で GIF にしていた。SVG に残る `data-step` は描画に影響しない
 
 ## 照合してから著者に見せる

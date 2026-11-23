@@ -1,25 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
-<defs>
-<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#242321"/></marker>
-<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C65F38"/></marker>
-</defs>
-<rect width="1200" height="1200" fill="#FAFAF7"/>
-<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">Wisdom and Letting Go, Seen Through Forecast Scoring</text>
-<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#242321">Paths of seeing and cultivation</text>
-<rect x="60" y="250" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
-<text x="380" y="336" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Mistaking b for the world</text>
-<text x="760" y="305" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">Misses come back,</text>
-<text x="760" y="360" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">b stays put</text>
-<line x1="380" y1="398" x2="380" y2="532" stroke="#C65F38" stroke-width="7" marker-end="url(#aa)"/>
-<text x="420" y="485" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#C65F38">Path of seeing</text>
-<rect x="60" y="540" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
-<text x="380" y="626" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Seeing b is a model</text>
-<line x1="380" y1="688" x2="380" y2="822" stroke="#C65F38" stroke-width="7" marker-end="url(#aa)"/>
-<text x="420" y="775" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#C65F38">Path of cultivation</text>
-<rect x="60" y="830" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
-<text x="380" y="916" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Moving b slowly toward p</text>
-<path d="M708,860 C820,860 820,940 708,940" fill="none" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
-<text x="840" y="885" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">Misses become</text>
-<text x="840" y="940" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">clues to fix b</text>
-<text x="600" y="1130" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">Mapping this to Buddhism is this essay's interpretation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="While you mistake b for the world, misses do not come back to b; when you see that b is a model, misses become clues for correcting b (this essay's reading)">
+<rect width="1200" height="1200" fill="#FBF8EF"/>
+<text x="60" y="70" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#058CB8"><tspan x="60">Wisdom and Letting Go of Attachment,</tspan><tspan x="60" dy="44">Seen Through How Weather Forecasts Are Scored</tspan></text>
+<text x="60" y="186" font-family="'Noto Serif JP', 'Noto Serif CJK JP', serif" font-weight="bold" font-size="56" fill="#1A1A1A">Whether a miss comes back to belief</text>
+<text x="60" y="300" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">Mistaking b for the world</text>
+<rect x="60" y="340" width="240" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text x="180" y="415" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">Belief b</text>
+<rect x="840" y="340" width="300" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text x="990" y="415" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Missed result</text>
+<line x1="300" y1="400" x2="810" y2="400" stroke="#1A1A1A" stroke-width="5"/>
+<polygon points="838,400 806,382 806,418" fill="#1A1A1A"/>
+<text x="570" y="380" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Forecast</text>
+<polyline points="990,460 990,530 640,530" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-dasharray="14 10"/>
+<line x1="590" y1="505" x2="640" y2="555" stroke="#1A1A1A" stroke-width="5"/>
+<line x1="590" y1="555" x2="640" y2="505" stroke="#1A1A1A" stroke-width="5"/>
+<text x="1140" y="590" text-anchor="end" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Written off as “just chance”</text>
+<text x="210" y="520" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">b does not move</text>
+<text x="60" y="700" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="42" fill="#1A1A1A">Path of seeing: you see that b is a model</text>
+<rect x="60" y="740" width="240" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text x="180" y="815" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="42" fill="#1A1A1A">Belief b</text>
+<rect x="840" y="740" width="300" height="120" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text x="990" y="815" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Missed result</text>
+<line x1="300" y1="800" x2="810" y2="800" stroke="#1A1A1A" stroke-width="5"/>
+<polygon points="838,800 806,782 806,818" fill="#1A1A1A"/>
+<text x="570" y="780" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Forecast</text>
+<polyline points="990,860 990,930 180,930 180,892" fill="none" stroke="#058CB8" stroke-width="7"/>
+<polygon points="180,864 160,898 200,898" fill="#058CB8"/>
+<text x="585" y="985" text-anchor="middle" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="bold" font-size="38" fill="#046F92">It becomes a clue for correcting b</text>
+<text x="60" y="1100" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#1A1A1A">Path of cultivation: move b little by little toward p</text>
+<text x="1140" y="1160" text-anchor="end" font-family="'IBM Plex Sans JP', 'Noto Sans CJK JP', sans-serif" font-weight="500" font-size="36" fill="#5C5A55">this essay’s reading</text>
 </svg>
