@@ -215,7 +215,7 @@ Japanese originals on Zenn; English editions on Dev.to, or as source in `article
 Japanese canonical on note, English edition on Substack; sources in `note/` and `substack/`.
 
 - **2026-11-23** JA: [智慧と執着の手放しを、天気予報の採点から読み直す](https://note.com/sakamaki4228/n/n9394b2736f1d) (note)
-  EN: —
+  EN: [Wisdom and Letting Go of Attachment, Seen Through How Weather Forecasts Are Scored](https://shimo4228.substack.com/p/wisdom-and-letting-go-of-attachment) (Substack)
 - **2026-11-21** JA: [考えないことは、瞑想における熟達の到達点なのか](https://note.com/sakamaki4228/n/n6c4dbc045248) (note)
   EN: [Is Not Thinking the Endpoint of Mastery in Meditation?](https://shimo4228.substack.com/p/is-not-thinking-the-endpoint-of-mastery) (Substack)
 - **2026-11-15** JA: [宗派の争いは、仏教の失敗なのか](https://note.com/sakamaki4228/n/ne1d4a117954e) (note)

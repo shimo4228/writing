@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#242321"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C65F38"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#FAFAF7"/>
+<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">Wisdom and Letting Go, Seen Through Forecast Scoring</text>
+<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#242321">Paths of seeing and cultivation</text>
+<rect x="60" y="250" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="380" y="336" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Mistaking b for the world</text>
+<text x="760" y="305" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">Misses come back,</text>
+<text x="760" y="360" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">b stays put</text>
+<line x1="380" y1="398" x2="380" y2="532" stroke="#C65F38" stroke-width="7" marker-end="url(#aa)"/>
+<text x="420" y="485" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#C65F38">Path of seeing</text>
+<rect x="60" y="540" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="380" y="626" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Seeing b is a model</text>
+<line x1="380" y1="688" x2="380" y2="822" stroke="#C65F38" stroke-width="7" marker-end="url(#aa)"/>
+<text x="420" y="775" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#C65F38">Path of cultivation</text>
+<rect x="60" y="830" width="640" height="140" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="380" y="916" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#242321">Moving b slowly toward p</text>
+<path d="M708,860 C820,860 820,940 708,940" fill="none" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
+<text x="840" y="885" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">Misses become</text>
+<text x="840" y="940" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#242321">clues to fix b</text>
+<text x="600" y="1130" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">Mapping this to Buddhism is this essay's interpretation</text>
+</svg>
