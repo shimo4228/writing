@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#242321"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C65F38"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#FAFAF7"/>
+<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">智慧と執着の手放しを、天気予報の採点から読み直す</text>
+<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#242321">驚きを小さくする二つの道</text>
+<rect x="250" y="240" width="700" height="160" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="600" y="315" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#242321">驚きを小さくする</text>
+<text x="600" y="375" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#242321">自由エネルギー原理の見方</text>
+<line x1="470" y1="408" x2="330" y2="492" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
+<line x1="730" y1="408" x2="870" y2="492" stroke="#242321" stroke-width="5" marker-end="url(#ai)"/>
+<rect x="60" y="500" width="510" height="200" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="315" y="585" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#242321">信念を</text>
+<text x="315" y="645" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#242321">世界に合わせる</text>
+<rect x="630" y="500" width="510" height="200" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="885" y="585" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#242321">行動で世界を</text>
+<text x="885" y="645" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#242321">予測に合わせる</text>
+<text x="315" y="800" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="44" fill="#C65F38">智慧に当たる</text>
+<text x="315" y="870" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="40" fill="#242321">(b − p)² を小さくする</text>
+<text x="885" y="800" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="42" fill="#C65F38">行き過ぎが執着に当たる</text>
+<text x="885" y="870" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="40" fill="#242321">握りしめた予測を守る</text>
+<text x="600" y="1000" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="40" fill="#242321">天気の予報には、左の道しかない</text>
+<text x="600" y="1130" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">仏教への当てはめは、この文章の解釈</text>
+</svg>

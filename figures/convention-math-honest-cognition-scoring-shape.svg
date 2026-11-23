@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#242321"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C65F38"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#FAFAF7"/>
+<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#C65F38">智慧と執着の手放しを、天気予報の採点から読み直す</text>
+<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#242321">採点の形で、得になる言い方が変わる</text>
+<text x="600" y="262" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="40" fill="#242321">本当に7割で降ると思う人の、失点の見込み</text>
+<text x="580" y="380" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#242321">二乗</text>
+<text x="950" y="380" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#242321">絶対値</text>
+<text x="60" y="550" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#242321">「7割」と言う</text>
+<text x="60" y="770" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#242321">「10割」と言う</text>
+<rect x="430" y="450" width="300" height="170" rx="16" fill="#FAFAF7" stroke="#C65F38" stroke-width="7"/>
+<text x="580" y="558" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="64" fill="#C65F38">0.21</text>
+<rect x="800" y="450" width="300" height="170" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="950" y="558" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="64" fill="#242321">0.42</text>
+<rect x="430" y="670" width="300" height="170" rx="16" fill="#FAFAF7" stroke="#242321" stroke-width="5"/>
+<text x="580" y="778" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="64" fill="#242321">0.3</text>
+<rect x="800" y="670" width="300" height="170" rx="16" fill="#FAFAF7" stroke="#C65F38" stroke-width="7"/>
+<text x="950" y="778" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="64" fill="#C65F38">0.3</text>
+<rect x="60" y="912" width="60" height="40" rx="8" fill="#FAFAF7" stroke="#C65F38" stroke-width="7"/>
+<text x="140" y="946" text-anchor="start" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#242321">＝ 失点の見込みが小さいほう</text>
+<text x="600" y="1060" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="42" fill="#242321">二乗では、思っているとおりに言うのが得</text>
+<text x="600" y="1130" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="42" fill="#242321">絶対値では、言い切るのが得</text>
+</svg>

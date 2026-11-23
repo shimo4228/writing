@@ -66,6 +66,7 @@ python3 -c "import json;d=json.load(open('$D/note.json'))['data'];print(d['publi
 
 | slug | 公開 | tags |
 |---|---|---|
+| convention-math-honest-cognition | 2026-11-23 | #瞑想 #仏教 #執着 #確率 #天気予報 #情報理論 #自由エネルギー原理 |
 | thinking-romanticism | 2026-11-21 | #瞑想 #上達 #暗黙知 #ポランニー #熟達 |
 | stopped-music-ran-out-of-asks | 2026-11-09 | #AIコーディング #AIと音楽 #剥奪 #作る意味 #音楽をやめた |
 | harness-scope-writing-harness | 2026-10-04 | #Claude #スキル #AIライティング #MOD #ハーネス #自動化したいこと #ClaudeMods |

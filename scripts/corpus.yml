@@ -4,6 +4,12 @@
 # Zenn/Dev.to articles are NOT listed here — their source of truth is articles/*.md.
 
 essays:
+  - slug: convention-math-honest-cognition
+    date: 2026-11-23
+    ja:
+      title: 智慧と執着の手放しを、天気予報の採点から読み直す
+      url: https://note.com/sakamaki4228/n/n9394b2736f1d
+      file: note/convention-math-honest-cognition.md
   - slug: thinking-romanticism
     date: 2026-11-21
     ja:
