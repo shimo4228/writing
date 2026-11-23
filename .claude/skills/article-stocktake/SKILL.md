@@ -48,7 +48,7 @@ cd scripts && uv run python metrics_snapshot.py
   - `{"ts", "source": "note_dash", "slug", "note_url", "status", "impressions", "pv", "likes", "comments", "published_at"}`
   - アカウント合計は `"type": "account"` と `"window"` を付けた 1 行
 - `slug` は repo の slug。Zenn は表のリンク `zenn.dev/link/articles/<slug>`、note は `scripts/corpus.yml` の URL またはタイトル一致で引く。引けない行は `slug` を空にして `title` を残す
-- 数字はスクリーンショットから読まず、javascript_tool で DOM から取る。Zenn は `a[href*="/link/articles/"]`、note は `a[href*="/shimo4228/n/"]` ごとに、リンクを含む行の innerText を取り出して数値化し、件数が画面の記事数と一致するか確かめる。行の範囲は公開日（Zenn は「YYYY年M月D日に公開」）を目印に親要素をたどる — 題に「回」を含む記事があり、「回」を目印にすると数値の手前で止まる
+- 数字はスクリーンショットから読まず、javascript_tool で DOM から取る。Zenn は `a[href*="/link/articles/"]`、note は記事表の `tr` のうち `a[href*="/n/n"]` を含む行ごとに、セルの innerText を取り出して数値化し、件数が画面の記事数と一致するか確かめる（note のアカウントは `shimo4228` と `sakamaki4228` の 2 つで、ダッシュボードはログイン中の 1 つだけを出す。どちらを読んだかは `note_url` で分かり、account 行には `"note_account"` を付ける。2026-11-23 に `sakamaki4228` を初めて収集）。行の範囲は公開日（Zenn は「YYYY年M月D日に公開」）を目印に親要素をたどる — 題に「回」を含む記事があり、「回」を目印にすると数値の手前で止まる
 - `-` 表示は 0 として記録する
 - 組み込みブラウザでは、裏のタブ（`visibilityState: hidden`）でも note の記事表が読み込まれる（2026-10-05 確認）。Chrome の裏タブでは止まった
 - ダッシュボードがログイン画面へ飛んだら、Claude in Chrome（`mcp__claude-in-chrome__*`）で同じ画面を読む。Chrome でも未ログインなら、その source を飛ばして報告する（ログインは著者が行う。Zenn の Google ログインは組み込みブラウザでパスキーが使えないので、Chrome 側か別の確認方法を選ぶ）
