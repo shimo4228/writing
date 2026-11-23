@@ -37,7 +37,7 @@ Claude talks with the author, not article prose. For coding work such as `script
 
 ## Channel and format boundaries
 
-- Zenn: `articles/`; format and syntax are owned by `zenn-format`
+- Zenn: `articles/`; format and syntax are owned by `zenn-format`. No new Zenn articles since 2026-11-21 (author decision); only fixes to published ones
 - Dev.to: `articles-en/`; translation method is global `prose-translation`, platform conversion is `devto-translator`
 - note: `note/`（note 初出の JA 正本と、Zenn 記事の原文転載。転載の正本は `articles/`）
 - Substack EN translation: `substack/`

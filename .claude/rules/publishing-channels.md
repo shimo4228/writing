@@ -14,6 +14,8 @@ register、レビューの構成、機械検査、platform 形式、公開 hando
 | note | `note/*.md` | 読者が、一つの問いを自分の問題として考えられる | 日本語ですます、発見調。評価は問いへ開けるが事実は断定する | 観点別 5 本 | 新規稿はfrontmatterなし; brief の Figure plan が本文と一致（人手） | platform上限なし。feedで問いと対象が分かる。feedのカードで見えるのはPCで約33字・モバイルで約30字（2026-10-01 著者観測）なので、対象語と問いは先頭30字に置く | `note-publishing` |
 | Substack | `substack/*.md` | 英語圏の一般読者がJA正本と同じ問いを追える | Natural English、discovery tone。JA正本の確度を保つ | 観点別 5 本 | 新規稿はfrontmatterなし; `prose-translation`後のレビュー完了; 図は英語版でJA稿と同じ位置 | title/subtitleを分ける | `substack-publishing` |
 
+Zenn の行は、2026-11-21 以降は既公開の記事を直すときにだけ使う（新規投稿はしない。Cadence and scheduling）。Dev.to は続ける。
+
 path がどの行にも一致しない、または複数行に一致する場合、`writing-ecosystem` と
 `quality-gate` は推測せず BLOCKED を返す。
 
@@ -107,9 +109,9 @@ Zennの記事ページはhubへのリンクを`<a href>`として持たない（
 
 ## Cadence and scheduling
 
-- Zenn: 週1本以上（下限。2026-10-22 著者判断、旧「週2〜3本」）。火〜水 7:00〜9:00 JSTを優先し、burstしない
+- Zenn: 新しい記事は投稿しない（2026-11-21 著者判断。旧「週1本以上」）。既公開の記事の修正だけを扱う
 - note: 著者が一括承認した原文転載を毎日09:00 JSTに最大1本。検証と有効化条件は `docs/note-pipeline.md`
-- JP/EN pair: Zenn 09:00 JST、Dev.toは著者の公開GO後に英訳ができ次第すぐ投稿するのを既定とする
+- Dev.to: 続ける（2026-11-21 著者判断）。著者の公開GO後に英訳ができ次第すぐ投稿するのを既定とする。Zenn の新規投稿をやめたので、Zenn 09:00 JST と組にする予約は無くなった
 - `scripts/schedule.json` schemaは `.claude/refs/schedule-schema.md`
 
 ## Dev.to contract
