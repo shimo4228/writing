@@ -3,6 +3,22 @@
  "items": [
   {
    "kind": "essay",
+   "slug": "meditate-only-when-unhappy",
+   "date": "2026-11-28",
+   "published_at": "2026-11-28 00:00",
+   "ja": {
+    "title": "悩みがないとき、私はあまり瞑想をしていない",
+    "url": "https://note.com/sakamaki4228/n/n3774d47259ae",
+    "platform": "note"
+   },
+   "en": {
+    "title": "When I Have No Troubles, I Do Not Meditate Much",
+    "url": "https://shimo4228.substack.com/p/when-i-have-no-troubles-i-do-not",
+    "platform": "Substack"
+   }
+  },
+  {
+   "kind": "essay",
    "slug": "convention-math-honest-cognition",
    "date": "2026-11-23",
    "published_at": "2026-11-23 00:00",

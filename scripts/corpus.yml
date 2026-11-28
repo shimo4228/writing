@@ -4,6 +4,16 @@
 # Zenn/Dev.to articles are NOT listed here — their source of truth is articles/*.md.
 
 essays:
+  - slug: meditate-only-when-unhappy
+    date: 2026-11-28
+    ja:
+      title: 悩みがないとき、私はあまり瞑想をしていない
+      url: https://note.com/sakamaki4228/n/n3774d47259ae
+      file: note/meditate-only-when-unhappy.md
+    en:
+      title: When I Have No Troubles, I Do Not Meditate Much
+      url: https://shimo4228.substack.com/p/when-i-have-no-troubles-i-do-not
+      file: substack/meditate-only-when-unhappy-en.md
   - slug: convention-math-honest-cognition
     date: 2026-11-23
     ja:
