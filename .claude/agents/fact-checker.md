@@ -85,6 +85,10 @@ Output format for each claim:
 > What would need to be true for this claim to be verifiable
 ```
 
+When a ⚠️ PARTIALLY claim is a detail of a doctrine, a scholarly theory or a tradition, write two options under Suggested fix:
+the more precise wording, and dropping the detail. The essay may not need the detail; the orchestrator chooses
+(`.claude/rules/writing-principles.md` principle 7).
+
 ### 出典ブロック
 
 After the per-claim verdicts, compile every source that PASSED (✅ ACCURATE / ⚠️ PARTIALLY) into a **paste-ready sources block** for the article's 出典 / References section:

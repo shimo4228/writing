@@ -11,7 +11,7 @@ origin: shimo4228
 人間読者向けコンテンツ（記事・エッセイ・ブログポスト・ニュースレター）を書く手順と、関わる skill・agent の
 役割分担の正本。
 
-**書き始める前に `~/MyAI_Lab/writing/.claude/rules/writing-principles.md`（執筆の背骨: 著者の方針と原理 6 本）を読む。**
+**書き始める前に `~/MyAI_Lab/writing/.claude/rules/writing-principles.md`（執筆の背骨: 著者の方針と原理 7 本）を読む。**
 この repo で作業していれば rules として常駐しているが、別 repo からの `--add-dir` や他 skill からの参照では載っていない。
 判断は背骨から導き、本 skill は手順・役割・受け入れの規律だけを持つ。
 
@@ -38,7 +38,7 @@ pointer、`collect-context` が作る evidence dossier の順に限定して受�
 |---------|---------------|-----|----------|
 | **Theme discovery** | `session-theme-mining` skill | Claude / Codex 履歴横断から 0〜3 件の同格な問いを発見し、著者の選択で止まる | 執筆スコープがまだ決まっていないとき |
 | **Pre-write** | `collect-context` skill | 素材収集と証拠台帳（Claims Register / 一次・⚠未検証の tier）。編集判断はしない | 執筆前に素材を集めるとき |
-| **Interview** | `.claude/skills/article-interview/SKILL.md` | 著者に一問ずつ聞き、台帳を dossier 末尾に書き、方向を著者が選ぶ。構成・題・命題は出さない | 素材集めの後、brief の前 |
+| **Interview / 議論** | `.claude/skills/article-interview/SKILL.md`（記録のある稿）/ 本 skill §2b の議論（考えが材料の稿） | 著者に聞くか議論し、台帳を dossier 末尾に書き、方向を著者が選ぶ。構成・題・命題は出さない | 素材集めの後、brief の前 |
 | **Write** | 本 skill「editorial brief と執筆フロー」 | 中心命題・記事の線・証拠選択・構成・執筆 | 初稿・改稿 |
 | **Title** | `headline-craft` skill | 「開かせる一行」の候補生成と、本文から切り離した初見読み・約束の監査 | 著者の内容 GO 後、quality-gate の前 |
 | **Review: 観点別** | `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` agent | 構造・確度・説明と証拠・文章と語・規約を 1 観点ずつ。総合評価は出さない | 初稿のレビュー時（全 channel） |
@@ -60,7 +60,7 @@ local contract から出力 channel と読者を決める。テーマ未選択�
 
 ### 2. Collect, interview, then brief
 
-方向は著者へのインタビューから見つけ、著者が選ぶ。構成・plan・節表は、方向が決まって brief を書くまで作らない
+方向は著者へのインタビューか著者との議論から見つけ、著者が選ぶ。構成・plan・節表は、方向が決まって brief を書くまで作らない
 （材料から先に骨組みを作ると、対話がその骨組みの確認になる）。
 
 **2a. 集める。** 過去セッションや複数 repo の記録を素材にするときは `collect-context` で evidence dossier を作る
@@ -68,10 +68,22 @@ local contract から出力 channel と読者を決める。テーマ未選択�
 記録の無い稿（考えが材料のエッセイ、外部の言説への意見、まだ実装していない仮説）は 2a を飛ばし、2b から入る。
 「〜をやった話」なら記録がある、「〜と思っている話」なら無い。
 
-**2b. 聞く。** `.claude/skills/article-interview/SKILL.md` を読み、その手順で著者に聞く。dossier があればその path を
-持って入る。台帳は dossier 末尾の `## インタビュー` 節に書き、方向は著者が選ぶ。session-theme-mining で選ばれた問いと
-dossier の Claims は聞き手の準備で、方向の材料ではない。方向（何を問う記事にするか）は orchestrator が代わりに決めない —
-候補を同格で並べ、著者が選ぶ。
+**2b. 聞くか、議論する。** 入口は稿の材料で決まる。台帳はどちらの入口でも `article-interview/references/ledger.md` の形で、
+dossier 末尾の `## インタビュー` 節に書く（dossier が無ければ `drafts/article-context_<slug>_<date>.md` に節だけのファイルを作る）。
+方向は著者が選ぶ。
+
+- 記録のある稿（「〜をやった話」）は `.claude/skills/article-interview/SKILL.md` を読み、その手順で著者に聞く。dossier の
+  path を持って入る
+- 考えが材料の稿（2a を飛ばす稿）は議論から入る。orchestrator は著者の発言に、自分の読み・隣の話題・仮の場面を返して
+  話を広げ、著者がそれを直す言葉を待つ。読みは暫定の形で出す。答えの出ない問いは答えを求めず、出なかったことを台帳⑤に
+  書く。聞き手が出した読みは台帳④に `〔聞き手〕` を頭に付けて書き、著者が自分の語で受け直したら、その語を①に書く。
+  素材になるのは①に入ったものだけで、`〔聞き手〕` のまま残った読みは brief の Out of scope に置く。議論の間は構成を出さない。
+  著者の合図があるか、著者の受け直しに新しいものが出なくなったら、①に入った語だけで理屈の段を並べて見せる。段は方向の
+  候補で、節には割り付けない。著者が残した段を台帳⑥の選んだ方向に、外した段を捨てた方向に書き、逆の確認
+  （「私が拾えていない別の中心はありますか」）を 1 回だけ聞く。著者が `/article-interview` を呼んだときは、その手順で聞く
+
+session-theme-mining で選ばれた問いと dossier の Claims は聞き手の準備で、方向の材料ではない。方向（何を問う記事にするか）は
+orchestrator が代わりに決めない — 候補が複数あるときは同格で並べ、著者が選ぶ。
 
 **2c. 差分を集める。** 選んだ方向で要るのに dossier に無い出来事（著者が語った出来事を含む）を、`collect-context` で
 足す。稿が外部言説に対する新規性を主張するときは、選んだ方向の同型の主張だけを skill: `search-first` で調べ、結果を
@@ -93,7 +105,7 @@ Spine: <記事の線。形は題材から選ぶ（因果を追う / 比べる / 
 Selected evidence:
 - <evidence id>: <記事の線での役割。台帳②の出来事との対応>
 Out of scope:
-- <先頭に台帳⑥の捨てた方向、⑤の入らないと言われた記録。次に面白いがこの命題を進めない論点。記録や計測で確かめられる推論は、ここへ落とす前に著者へ聞く（背骨 4）。著者が通読で捨てた段落は聞き直さずに置く>
+- <先頭に台帳⑥の捨てた方向、⑤の入らないと言われた記録。次に面白いがこの命題を進めない論点と、著者が学んで知っているが命題がその語なしに進む概念・学説（背骨 7）。記録や計測で確かめられる推論は、ここへ落とす前に著者へ聞く（背骨 4）。著者が通読で捨てた段落は聞き直さずに置く>
 ```
 
 読者が何を知っているかを確かめるのは著者の通読である。Entry bridge は既存の疑問への接続と、新しい疑問が
@@ -104,7 +116,7 @@ Out of scope:
 ### 3. Outline and draft
 
 導入は Entry bridge の場面・観察・問いで開く。執筆理由や背景は、読者を場面に置いた後に、その場面が
-要る分だけ書く。読者が共有していない前提は本文で補う。各 load-bearing section に Spine 上の役割を
+要る分だけ書く。読者が共有していない前提は本文で補う。補う前に、その前提を要る語ごと外せるかを見る（背骨 7）。各 load-bearing section に Spine 上の役割を
 一つだけ割り当て、採用 evidence を紐付ける。並列の agenda を節として足さない。語・節の切れ目・時間・
 証拠の置き方は背骨の 2・5・6 に従う。本文は orchestrator の文章で書く。brief の Author's words と台帳は素材で、
 答えの順や言い回しをなぞって並べない（背骨 2・4）。読者を入れる場面、節の順、例、機序の説明は orchestrator が組み立て、
@@ -213,6 +225,7 @@ note / Substack のエッセイは [`references/essay-figures.md`](references/es
   | 評価の語・主張が、著者の発言や根拠より強い | 常に採用検討。限定句で済ませず、語を戻すか事実を確かめる |
   | カテゴリのすり替え（実行↔動機、順番づけ↔確率の近さ 等） | 常に採用検討 |
   | 概念・歴史的接続の過大主張、帰属の誤り | 常に採用検討 |
+  | 専門語・学説の説明不足、説明を精密にする直し案（観点別・初見・fact-checker） | 足す前に、その語や話題を外して言えるかを試す。外せないときだけ、著者の理解として短く足す（背骨 7） |
   | 文体規約違反（register 混在・意図外の常体） | 採用（意図的ブレイクと照合の上で） |
   | 構造再設計の提案 | orchestrator が採否を決め、理由を処分記録に書く |
 

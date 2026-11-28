@@ -74,7 +74,7 @@ evidenceだけを使い、snippetは実行・検証済みにする。code block�
 ## Material locations
 
 - evidence dossier: `drafts/article-context_<slug>_<date>.md`（collect-context の既定名。`drafts/` は git 管理外）。末尾の
-  `## インタビュー` 節が article-interview の台帳
+  `## インタビュー` 節がインタビューと議論の台帳
 - editorial brief: `docs/plans/<slug>.md` — 公開（git に載る。公開可能な書き方で書く）
 - レビューに渡した版・著者の指摘: `drafts/<slug>/review.md`（旧稿は `frozen.md`）、`drafts/<slug>.corrections.md` — 非公開（`drafts/` は gitignore）
 - 認証・画面ログ・投稿台帳: `.notes/` — 非公開（gitignore）
