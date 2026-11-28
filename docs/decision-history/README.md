@@ -21,6 +21,7 @@ Status 欄と日付つき注記もその日の状態。新しい判断は旧記�
 | [0013](0013-first-contact-read-on-codex.md) | 初見の読みを Codex に移し、cross-model review を兼ねさせる | 2026-09-27 |
 | [0014](0014-writing-backbone-in-resident-rules.md) | 執筆の背骨を常駐 rule に置き、writing-ecosystem の細則を原理へ畳む | 2026-09-29 |
 | [0015](0015-persona-read-loop-before-freeze.md) | Zenn 稿の構造凍結前に、記事ごとのペルソナ読みで見せ方を改稿するループを置く | 2026-10-09 |
+| [0016](0016-learned-material-as-background-and-discussion-entry.md) | 学んだことを背景に置く原理を背骨に足し、考えが材料の稿に議論の入口を置いた | 2026-11-29 |
 
 ## Template
 
