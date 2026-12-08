@@ -65,6 +65,8 @@ companion script の `task` を 1 回呼ぶ中継役である。試行では Cod
 
 > **注記（2026-11-02, read-through-log）**: 発火した。config の `model`（gpt-6.1-sol）はこのアカウントで使えず、harness-stocktake-after-doctor の初見の読みは gpt-5.6-sol で走った。10-12 の claude-code-eval-concepts は gpt-6-astra で、Review-when 1 の「3 本の間モデルを変えない」はこの稿で途切れている。config の `model` は著者が見直す。
 
+> **注記（2026-12-08, read-through-log）**: Review-when 1 に文面上は当たった。2026-11-21・11-23・11-28 の 3 本で Codex の先取りは 0 だった。ただし 11-23 と 11-28 は Codex のモデルが未確認で、「3 本の間モデルを変えない」を判定できない。11-21 の Codex の指摘 3 件は採用され、通読でも戻されなかった（先取りの数え方はこれを拾わない）。著者は初見の読みを外さず、checklist から観点別レビューと重なる 3 節を外して残すと決めた（`docs/plans/review-chain-publishing-order.md` 項目 2）。
+
 ## Alternatives Considered
 
 - **現状維持：Claude の `prose-clarity-reviewer` を残し、cross-model review を plugin で別に 1 回回す（panel 4 本）** —

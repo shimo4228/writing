@@ -103,7 +103,7 @@ Spelling and wording decisions carried across articles are listed in the 表記 
 
 ## How often are new articles published?
 
-Publishing cadence is at least one Zenn article per week (a floor, set on 2026-10-22; it was 2–3 per week from March 2026), not daily. The 2–3 per week policy was adopted in March 2026 after Zenn announced anti-spam measures against high-frequency AI-generated content. The prior daily-publishing cadence hit per-user rate limits that varied by Zenn's internal metrics. Current operation emphasizes a stock-and-distribute model: drafts accumulate, then are released during the buzz window of Tuesday–Wednesday 07:00–09:00 JST using the `published_at` scheduling field. Quality density per article is explicitly prioritized over publication frequency, following Zenn's stated principle that "humans must remain the primary agent" in content creation.
+No new Zenn articles have been posted since 2026-11-21 (author decision); published Zenn articles are only corrected. New writing goes to note in Japanese, with English translations on Substack, and Dev.to continues: an English version is posted as soon as it is ready after the author's publication go-ahead. Approved reprints of earlier articles go to note at most one per day at 09:00 JST. Before 2026-11-21 the Zenn floor was one article per week (set on 2026-10-22; 2–3 per week from March 2026, adopted after Zenn announced anti-spam measures against high-frequency AI-generated content). The values are defined in the Cadence and scheduling section of `.claude/rules/publishing-channels.md`.
 
 ## What license governs the articles?
 
