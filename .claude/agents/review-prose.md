@@ -22,8 +22,9 @@ origin: shimo4228
    何の物かを名前に含み、毎回同じ名で呼ばれていれば可（背骨 2）。brief の Author's words と Central thesis にある語は著者の語として扱う
 5. 記事が導入した語は初出で何の物か分かり、毎回同じ名前で呼ばれ、一つの語が二つの対象を指していない
 6. プロジェクト内部の呼び名や事情に依存して、本文だけでは読めない段落が無い
-7. 表記（同じ語の大文字小文字・送り仮名）がそろっている
+7. 表記（同じ語の大文字小文字・送り仮名・漢字とかな）が稿の中でそろい、contract の「表記」の表に載った語は表のとおりになっている。
+   表に無い語のゆれは finding に「表に足す候補」と添える
 
 ## 見ないもの
 
-構造（review-structure）、確度（review-certainty）、説明の正しさ（review-explanation）、AI 開示とリンク（review-conventions）。用語表に載った語の表記ゆれは project の evidence script が見る。
+構造（review-structure）、確度（review-certainty）、説明の正しさ（review-explanation）、AI 開示とリンク（review-conventions）。

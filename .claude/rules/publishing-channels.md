@@ -96,17 +96,19 @@ Zennの記事ページはhubへのリンクを`<a href>`として持たない（
 
 本文中のself-linkは読者の実行導線または直前の主張を支える一次資料に限定し、それ以外は末尾へ置く。
 
-## Project terminology
+## 表記
 
-| Use | Do not rewrite as |
-|---|---|
-| pdf2anki | PDF2Anki, pdf-to-anki, Pdf2Anki |
-| Claude-Native | Claude-first, Claude based |
-| CLI-First | CLI first, command-line first |
-| 半自動 (Semi-automated) | semi-automatic, partially automated |
-| Anki card | flashcard, card alone |
-| LLM critique | AI critique, model critique |
-| TDD (Test-Driven Development) | test driven, test-first |
+この repo の稿で決めた表記。reviewer と翻訳はこの表に従う。「」で引く発言、コード、固有名は対象にしない。
+`review-prose` が稿の中の表記ゆれを挙げ、orchestrator がどちらかに決めたら、その処分と同じターンでここに 1 行足す。
+著者が通読で表記を直したときも足す。
+
+| 使う | 使わない | 範囲 |
+|---|---|---|
+| ない | 無い | 地の文 |
+| いま | 今 | 地の文 |
+| 段階 | 段 | 段階の意味で使うとき |
+| 解釈 | 読み | 解釈の意味で使うとき |
+| 手段 | 手 | 手段の意味で使うとき |
 
 ## Cadence and scheduling
 

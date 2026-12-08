@@ -99,7 +99,7 @@ The sole human-prose orchestrator is project-local `writing-ecosystem`. Theme di
 
 ## What terminology must stay consistent across articles?
 
-Terminology consistency is defined in `.claude/rules/publishing-channels.md`. The canonical forms are `pdf2anki`, `Claude-Native`, `CLI-First`, `半自動 (Semi-automated)`, `Anki card`, `LLM critique`, and `TDD (Test-Driven Development)`. There is no automated prose-lint enforcement.
+Spelling and wording decisions carried across articles are listed in the 表記 table of `.claude/rules/publishing-channels.md` (for example ない rather than 無い in running prose). Reviewers and translators follow that table; quoted speech, code, and proper names are exempt. The table grows by one row each time a draft settles a variant.
 
 ## How often are new articles published?
 

@@ -341,22 +341,6 @@ def test_shell_comment_in_code_block_is_not_an_h1(repo: Path) -> None:
     assert "body-heading-not-h2" not in rules(ze.evaluate(p, repo))
 
 
-def test_wrong_terminology_inside_a_code_block_is_not_a_deviation(repo: Path) -> None:
-    """The single corpus hit was a prh.yml example that lists wrong forms on purpose."""
-    body = "\n## 見出し\n\n```yaml\nexpected: Claude-Native\npatterns:\n  - Claude based\n```\n"
-    p = write(repo, "sample", article(body=body))
-    assert "terminology" not in rules(ze.evaluate(p, repo))
-
-
-def test_wrong_terminology_in_prose_is_a_deviation(repo: Path) -> None:
-    body = "\n## 見出し\n\nこれは Claude based な設計です。\n"
-    p = write(repo, "sample", article(body=body))
-    assert "terminology" in rules(ze.evaluate(p, repo))
-
-
-# --- CLI ------------------------------------------------------------------
-
-
 def test_cli_json_over_a_directory(repo: Path, capsys: pytest.CaptureFixture[str]) -> None:
     write(repo, "a", article("a"))
     write(repo, "b", article("b"))

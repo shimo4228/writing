@@ -10,7 +10,7 @@ fresh-context reviewers and the author. There is no exit 1.
 Canonical sources for the values checked here:
 
 - ``.claude/rules/publishing-channels.md`` — channel table, Zenn frontmatter,
-  Zenn-specific syntax, Related links, Project terminology
+  Zenn-specific syntax, Related links
 - ``.claude/skills/zenn-format/SKILL.md`` — frontmatter fields, emoji / topics,
   code blocks, images, links, message blocks
 - ``.claude/skills/writing-ecosystem/references/publication-procedures.md`` —
@@ -23,7 +23,7 @@ Two output layers, deliberately separated:
   published before the check existed. Reported, not counted as a deviation, so
   the check is not red on day one.
 - ``signals`` — hybrid counts the script can measure but cannot interpret
-  (register mixing, term variants, self-link placement). A reviewer reads these.
+  (register mixing, self-link placement). A reviewer reads these.
 
 Usage::
 
@@ -57,17 +57,6 @@ VALID_TYPES = {"tech", "idea"}
 # AI 開示 block の見出し語。全 Zenn 稿に入れたので grandfathered は持たない (ADR-0012 注記)
 DISCLOSURE_LABEL = "**この記事の書き方**"
 TOPICS_MIN, TOPICS_MAX = 1, 5
-
-# Project terminology — Use / Do not rewrite as
-TERMINOLOGY = {
-    "pdf2anki": ["PDF2Anki", "pdf-to-anki", "Pdf2Anki"],
-    "Claude-Native": ["Claude-first", "Claude based"],
-    "CLI-First": ["CLI first", "command-line first"],
-    "半自動": ["semi-automatic", "partially automated"],
-    "Anki card": ["flashcard"],
-    "LLM critique": ["AI critique", "model critique"],
-    "TDD": ["test driven", "test-first"],
-}
 
 # Personal-path detection is username-based on purpose. A bare ``/Users/`` match
 # fires on every sanitised placeholder: measured 2026-08-27 over 70 articles, all
@@ -300,16 +289,6 @@ def check_safety(a: Article, dev: list, info: dict) -> None:
             dev.append({"rule": "secret-pattern", "kind": name})
 
 
-def check_terminology(a: Article, dev: list) -> None:
-    # Prose only. An article *about* terminology rules quotes the wrong forms
-    # inside code blocks on purpose — measured 2026-08-27: the single corpus hit
-    # was ``Claude based`` inside a prh.yml example in claude-code-zenn-writing-env.
-    for correct, wrong_forms in TERMINOLOGY.items():
-        hits = [w for w in wrong_forms if re.search(re.escape(w), a.prose)]
-        if hits:
-            dev.append({"rule": "terminology", "use": correct, "found": hits})
-
-
 def collect_signals(a: Article) -> dict:
     """Hybrid layer: the script counts, a reviewer interprets."""
     # The disclosure block is a fixed-register template, not the author's prose.
@@ -362,7 +341,6 @@ def evaluate(path: Path, root: Path, online: bool = False) -> dict:
     check_links(a, root, dev, info)
     check_disclosure(a, dev)
     check_safety(a, dev, info)
-    check_terminology(a, dev)
     if online:
         check_online(a, dev)
 

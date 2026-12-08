@@ -48,7 +48,7 @@ Claude talks with the author, not article prose. For coding work such as `script
 - note daily queue and scheduling: `docs/note-pipeline.md`
 - Zenn / Dev.to publishing pipeline: `publish-article`
 
-Exact register, audience promise, review aspects, title limit, `published_at`, cadence, terminology, and
+Exact register, audience promise, review aspects, title limit, `published_at`, cadence, 表記, and
 publish handoff are defined in `.claude/rules/publishing-channels.md`; do not duplicate their values here.
 
 Drafting stays in the orchestrator. Review and acceptance follow `writing-ecosystem` (resident in
