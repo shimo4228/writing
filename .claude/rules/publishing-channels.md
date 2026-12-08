@@ -24,15 +24,15 @@ path がどの行にも一致しない、または複数行に一致する場合
 全channelで次の証跡を要求する。レビューの回数と、反映後の稿を確かめる役は `writing-ecosystem` の指摘の処分規律が持つ。
 
 JP 正本がこの profile を通った後の EN 訳（Dev.to / Substack）は、`review-prose` と `review-conventions` の report とその処分記録、AI 開示、
-public-safety scan、channel の機械検査、著者の公開 GO で受け入れる。中身は JP で検証済みなので、初見の読み・
+public-safety、channel の機械検査、著者の公開 GO で受け入れる。中身は JP で検証済みなので、初見の読み・
 `fact-checker`・`headline-craft` は EN では回さない。EN の題は translator の推奨案で決める。
 
 - 処分記録: orchestratorが指摘ごとに採用・不採用と理由を1行ずつ残している
-- 観点別レビュー（`review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions`）:
-  レビューに渡した版への report が 5 本あり。CRITICAL と Pending / unverified は全件処分済み。「記録だけするもの」は処分記録に残っている
-- 初見の読み（Codex plugin の `codex:codex-rescue`、読み取り専用、文面は `writing-ecosystem/references/first-contact-read.md`）: レビューに渡した版への
+- 観点別レビュー: 初稿への report が 3 本（`review-structure` / `review-certainty` / `review-explanation`）、2 段目に渡した版への
+  report が 2 本（`review-prose` / `review-conventions`）あり。CRITICAL と Pending / unverified は全件処分済み。「記録だけするもの」は処分記録に残っている
+- 初見の読み（Codex plugin の `codex:codex-rescue`、読み取り専用、文面は `writing-ecosystem/references/first-contact-read.md`）: 初稿への
   reportあり、または処分記録に「別系統の読み: なし（理由）」。FAILの根拠になったfindingと、カテゴリのすり替え・事実誤り・帰属の誤りは全件処分済み
-- 語の自然さの読み（JP 稿のみ。Codex と Claude の 2 本、読み取り専用、文面は `writing-ecosystem/references/word-naturalness-read.md`）: 通読に渡した版への
+- 語の自然さの読み（JP 稿のみ。Codex と Claude の 2 本、読み取り専用、文面は `writing-ecosystem/references/word-naturalness-read.md`）: 2 段目に渡した版への
   report が 2 本あり（片方が使えないときは処分記録に「語の自然さの読み（<モデル>）: なし（理由）」）。両方の候補は全件処分済み
 - `fact-checker`: INACCURATEとPARTIALLYは全件処分済み（訂正、または一次ソースで反証）
 - 著者の内容GO: レビュー反映後の本文に対して出ている
@@ -41,7 +41,8 @@ public-safety scan、channel の機械検査、著者の公開 GO で受け入�
   最末尾に収録済み。Zenn も対象（AI 利用が前提の読者にも、この稿で誰が何をしたかは情報になる）
 - source embedding: Zenn/Dev.toは検証済み主張をinline linkまたはReferencesへ、note/Substackは
   検証済みsourceを末尾へ、orchestratorが編入済み。確かめるのは機械検査と著者の通読
-- public-safety scan: 秘密、個人path、未sanitized screenshot / raw log 0
+- public-safety: 秘密は commit 時の secret scan が止める。個人pathは Zenn 稿で `npm run evidence`、ほかの channel では
+  orchestrator が `/Users/` を grep して 0 件を確かめる。未sanitized screenshot / raw log は著者の通読が見る
 
 `quality-gate` はこのprofileと上表の機械検査を集約する。reviewerを起動したり、文章を再判定
 したりしない。
@@ -76,7 +77,7 @@ evidenceだけを使い、snippetは実行・検証済みにする。code block�
 - evidence dossier: `drafts/article-context_<slug>_<date>.md`（collect-context の既定名。`drafts/` は git 管理外）。末尾の
   `## インタビュー` 節がインタビューと議論の台帳
 - editorial brief: `docs/plans/<slug>.md` — 公開（git に載る。公開可能な書き方で書く）
-- レビューに渡した版・著者の指摘: `drafts/<slug>/review.md`（旧稿は `frozen.md`）、`drafts/<slug>.corrections.md` — 非公開（`drafts/` は gitignore）
+- レビューに渡した版・著者の指摘: `drafts/<slug>/review.md`（1 段目。旧稿は `frozen.md`）と `drafts/<slug>/review-2.md`（2 段目）、`drafts/<slug>.corrections.md` — 非公開（`drafts/` は gitignore）
 - 認証・画面ログ・投稿台帳: `.notes/` — 非公開（gitignore）
 
 ## Related links

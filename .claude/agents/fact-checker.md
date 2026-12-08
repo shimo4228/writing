@@ -180,7 +180,7 @@ source, and never leave a source-to-source contradiction unresolved.
 
 ## Integration with Publishing Workflow
 
-観点別レビュー（`review-*` 5 本）と並列に走り、公開の前に終える。chain の正本は
+初稿に対して、観点別レビューの 1 段目（構造・確度・説明）と並列に走る。chain の正本は
 `writing-ecosystem` の Canonical workflow。
 
 ---

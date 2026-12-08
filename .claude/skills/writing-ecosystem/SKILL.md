@@ -41,9 +41,9 @@ pointer、`collect-context` が作る evidence dossier の順に限定して受�
 | **Interview / 議論** | `.claude/skills/article-interview/SKILL.md`（記録のある稿）/ 本 skill §2b の議論（考えが材料の稿） | 著者に聞くか議論し、台帳を dossier 末尾に書き、方向を著者が選ぶ。構成・題・命題は出さない | 素材集めの後、brief の前 |
 | **Write** | 本 skill「editorial brief と執筆フロー」 | 中心命題・記事の線・証拠選択・構成・執筆 | 初稿・改稿 |
 | **Title** | `headline-craft` skill | 「開かせる一行」の候補生成と、本文から切り離した初見読み・約束の監査 | 著者の内容 GO 後、quality-gate の前 |
-| **Review: 観点別** | `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` agent | 構造・確度・説明と証拠・文章と語・規約を 1 観点ずつ。総合評価は出さない | 初稿のレビュー時（全 channel） |
-| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は `prose-clarity-reviewer` agent） | 第一画面・中心命題・内部文脈依存・カテゴリのすり替え | 初稿のレビュー時 |
-| **Review: 事実** | `fact-checker` agent | 事実主張の Web 検証と、code / path / 出力のローカル照合 | 公開前検証時 |
+| **Review: 観点別** | `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` agent | 構造・確度・説明と証拠・文章と語・規約を 1 観点ずつ。総合評価は出さない | 1 段目（初稿）に構造・確度・説明、2 段目（1 段目の処分を反映した版）に文章と語・規約（全 channel） |
+| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は `prose-clarity-reviewer` agent） | brief を持たない読み手に見えるもの: 第一画面・内部文脈依存・遠い後方参照・時間の逆行・編集のメタ発言・直訳調と、矛盾・カテゴリのすり替え・帰属の誤り | 初稿のレビュー時（1 段目） |
+| **Review: 事実** | `fact-checker` agent | 事実主張の Web 検証と、code / path / 出力のローカル照合 | 初稿のレビュー時（1 段目） |
 | **Acceptance** | `quality-gate` skill | local contract の reviewer verdict と機械検査を集約 | 公開直前 |
 | **Publish** | project-local publishing skill | platform API / UI / schedule / corpus 更新 | 著者 GO 後 |
 | **Overlay** | `<project>/.claude/rules/*.md` | チャンネル固有の事実・配線 | プロジェクト内作業時のみ |
@@ -82,6 +82,9 @@ dossier 末尾の `## インタビュー` 節に書く（dossier が無ければ
   候補で、節には割り付けない。著者が残した段を台帳⑥の選んだ方向に、外した段を捨てた方向に書き、逆の確認
   （「私が拾えていない別の中心はありますか」）を 1 回だけ聞く。著者が `/article-interview` を呼んだときは、その手順で聞く
 
+どちらの入口でも、著者が「これは記事にしない」と言ったら、台帳⑥の「書かない」にその発言を書いて止まる。brief は書かない
+（見送りは方向の選択の一つで、台帳に残せば次に同じ題材が挙がったときに読める）。
+
 session-theme-mining で選ばれた問いと dossier の Claims は聞き手の準備で、方向の材料ではない。方向（何を問う記事にするか）は
 orchestrator が代わりに決めない — 候補が複数あるときは同格で並べ、著者が選ぶ。
 
@@ -92,7 +95,8 @@ brief の Out of scope か Entry bridge へ入れる。広い調査が要ると�
 
 **2d. brief。** 台帳と dossier から次の **editorial brief** を `docs/plans/<slug>.md` に書く（reviewer の dispatch prompt に
 この path を渡す）。著者に確認を求めるのは Spine だけで、他の欄は台帳と dossier から埋める — 方向は 2b で著者が
-選んでいる。進め方の plan が要るときは brief の後に書く。
+選んでいる。著者が Spine を見ずに「書いて」「レビューに回す」と言ったら確認を取らずに進み、処分記録の冒頭に
+「Spine の確認: なし（通読で受ける）」と書く。進め方の plan が要るときは brief の後に書く。
 
 ```markdown
 Reader: <台帳③「読者について出た語」の原文 1 行。無ければ channel contract の読者と書き、「著者の発言なし」と添える>
@@ -134,18 +138,22 @@ out-of-scope を保持する。翻訳先の local contract へ route し直す�
 
 ### 4. Review and content GO
 
-初稿ができたら、観点別レビュー 5 本・`fact-checker`・初見の読みを、同じ版に対して 1 回ずつ並列に回す。
-レビューに渡した版は `drafts/<slug>/review.md` に写して残し、処分記録の冒頭にその path を書く。稿はこの後も著者の通読で
+レビューは 2 段で、粗い観点から先に当てる。1 段目は初稿に、構造・確度・説明の観点別レビュー 3 本・`fact-checker`・初見の読みを
+1 回ずつ並列に回す。2 段目は、1 段目の処分を反映した版に、文章と語・規約の観点別レビュー 2 本と語の自然さの読みを
+1 回ずつ並列に回す（語・表記・規約は、段落が削られ文が書き直された後の版でしか確かめられない）。著者が通読するのは、
+2 段目の処分も反映した稿である。
+1 段目に渡した版は `drafts/<slug>/review.md` に、2 段目に渡した版は `drafts/<slug>/review-2.md` に写して残し、処分記録の冒頭に
+その path を書く（report の行番号は、その段に渡した版の行を指す）。稿はこの後も著者の通読で
 動くので、写しは「どの版への report か」を残すためのもので、構造を止める宣言ではない。写しと処分記録の組は、reviewer を
 変えるときに replay して確かめる材料になる。レビューの前に命題が動いたら、brief を書き直してから渡す（reviewer は brief を照合の
 相手にする）。
 
-**観点別レビュー。** `review-structure`（構造）・`review-certainty`（確度）・`review-explanation`（説明と証拠）・`review-prose`（文章と語）・
-`review-conventions`（規約）。各 agent は自分の観点だけを見て、総合評価を出さない（共通の約束は
+**観点別レビュー。** 1 段目が `review-structure`（構造）・`review-certainty`（確度）・`review-explanation`（説明と証拠）、2 段目が
+`review-prose`（文章と語）・`review-conventions`（規約）。各 agent は自分の観点だけを見て、総合評価を出さない（共通の約束は
 [`references/review-output-format.md`](references/review-output-format.md)）。観点を一つの agent にまとめると、観点どうしと全体の
 判断が滲む（eval-foundations 原則 5）。記事全体の判断は著者の通読が持つ（原則 4）。dispatch prompt には稿の path、channel、
 承認済み brief の path、dossier の path（末尾の `## インタビュー` 節が確度照合の一次資料）、AI が本文を生成したかを書く。
-同じ文面で 5 本に渡し、ほかの agent の結果は渡さない。全 channel で 5 本を回す（channel の違いは各 agent が contract の該当行から読む）。
+同じ段の agent には同じ文面を渡し、ほかの agent の結果は渡さない。全 channel で 5 本を回す（channel の違いは各 agent が contract の該当行から読む）。
 
 **事実。** `fact-checker` の dispatch prompt には証拠台帳と一次資料の path（repo、出力ファイル）を名指しで渡す — code / path / 出力の
 照合はこの agent が持ち、観点別レビューは判断だけを持つ。著者の発言から来た文でも、外の世界についての一般的な事実（用語の対応、
@@ -156,17 +164,18 @@ Codex plugin（openai/codex-plugin-cc）の `codex:codex-rescue` agent を backg
 の文面をそのまま渡す（文面を毎回組み立てない。原則 8）。central thesis・spine・成功基準は渡さない — 答えを持って読むと
 「何をしたのか分からない」を検出できなくなる（経緯は ADR-0013）。中継役の agent が返ってこないときは、Codex 側の結果を
 `node ~/.claude/plugins/cache/openai-codex/codex/*/scripts/codex-companion.mjs status` → `result <job-id>` で取り出す。
-Codex が使えないときは Claude で代替せず、処分記録に「別系統の読み: なし（理由）」と書き、著者への報告に 1 行で添える
+Codex が使えないときは Claude で代替せず、処分記録に「別系統の読み: なし（理由）」と書き、通読に渡すメッセージに 1 行で添える
 （同じ系統で埋めると、別系統の読みがあったように見える）。
 
-**語の自然さの読み（JP 稿）。** 採用した指摘を反映した後、著者の通読に渡す版を、Codex と Claude に同じ文面で
+**語の自然さの読み（JP 稿）。** 2 段目に渡した版を、Codex と Claude に同じ文面で
 語の使い方だけを 1 回ずつ読ませ、両方の候補を合わせて処分する。観点の多いレビューは語の転用を読み流し、語を列挙しても
 拾えるのはその周りだけになる（2026-11-23、「段」「読み」がレビュー 5 本を通って通読まで残った。観点を語に絞った例なしの
 文面なら、Codex も Claude も「段」を拾った）。文面と回し方は
 [`references/word-naturalness-read.md`](references/word-naturalness-read.md)。
 
-採用した指摘は orchestrator が反映し（回数と戻り条件は下の処分規律）、out-of-scope が本文へ戻っていないことと、
-語の自然さの読みの処分を確認してから著者が本文を通読し、**内容 GO** を出す。内容が確定するのはこの GO であり、タイトル作業はその後に置く。
+採用した指摘は段ごとに orchestrator が反映し（回数と戻り条件は下の処分規律）、out-of-scope が本文へ戻っていないことと、
+2 段目の処分を確認してから著者が本文を通読し、**内容 GO** を出す。通読に渡すメッセージには、レビューに従って著者の語を
+動かした箇所を添える（下の処分規律「著者の語を動かした直し」）。内容が確定するのはこの GO であり、タイトル作業はその後に置く。
 GO の時点で、通読の指摘数と、そのうちレビューが先に挙げていたのに orchestrator が処分で落とした件数を
 [`evals/read-through-log.md`](evals/read-through-log.md) に 1 行足す（全 channel。下の処分規律の「処分の偏りを見張る」）。
 
@@ -186,12 +195,17 @@ note / Substack のエッセイは [`references/essay-figures.md`](references/es
 - **裁定の書き戻し**: 裁定結果は memory でなく channel contract に書く（fresh-context reviewer に
   届く唯一の層）。著者が同種指摘を 2 回却下したら、その場で contract の該当行を更新または削除する
 - **著者の通読指摘は種類への指摘**: 1 箇所を指摘されたら、同じ型を全文から探して直す
-- **レビューの回数**: 観点別レビュー・初見の読み（Codex）は 1 本の稿に各 1 回。語の自然さの読みは、通読に渡す版に 1 回。レビュー修正を確かめるのは著者の通読で、reviewer ではない。修正を reviewer に読み
+- **レビューの回数**: 観点別レビュー 5 本・初見の読み（Codex）・語の自然さの読みは 1 本の稿に各 1 回（1 段目は初稿に、2 段目は 1 段目の処分を反映した版に）。
+  2 段目は 1 段目の反映を確かめる読みではなく、別の観点の 1 回目である。レビュー修正を確かめるのは著者の通読で、reviewer ではない。修正を reviewer に読み
   直させると、読むたびに新しい指摘が生まれて終わらず、限定句と段落分割が積もって本文が
   防御的になる
 - **処分記録**: orchestrator は指摘ごとに採用・不採用と理由を 1 行ずつ残し、`quality-gate` へ
-  レビューに渡した版への report と並べて渡す。受け入れの証跡は「その report + 処分記録 + 著者の
+  各段に渡した版への report と並べて渡す。受け入れの証跡は「その report + 処分記録 + 著者の
   内容 GO」で、反映後の稿への reviewer verdict は要らない
+- **著者の語を動かした直し**: レビューの指摘を採って、brief の Author's words・台帳①にある語か、著者が稿に自分で書いた文を
+  足す・外す・言い換える直しをしたら、処分記録のその行に `〔著者の語〕` と書く。通読に渡すメッセージに、著者が通読する稿での行番号と
+  動かした語を 1 件 1 行で並べる（例: `L42 「と思います」を外した（確度 F9）`）。並べるだけで採否は聞かず、稿に印も付けない —
+  著者は通読で気になった所だけを言う。この種の直しは通読で戻されやすい（2026-11-28 の稿で 3 件）
 - **著者の指摘を積む**: 著者の発言が brief・構成・本文・タイトルのどれかを変えたら、反映と同じターンで
   `drafts/<slug>.corrections.md`（gitignore 下、非公開）に 1 件ずつ足す。1 件は著者の発言をそのままコピーした原文・対象・
   修正前後の抜粋（各 2 行まで）・Trigger（何が起きて指摘したか）・Expect（修正が外れていたと分かる観測）。1 つの発言が

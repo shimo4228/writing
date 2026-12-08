@@ -1,6 +1,6 @@
 ---
 name: prose-clarity-reviewer
-description: "First-contact reader clarity checklist for human-primary articles, essays, blog posts, and newsletters: reads once as the audience declared by the project's publication channel contract and flags first-screen failure, coined-term overuse, central-thesis carry-through, editorial meta-commentary, insider-context dependency, and translationese. The default reader is Codex: writing-ecosystem §4 hands this file to `codex:codex-rescue` as its checklist after structural freeze. Dispatch it as a Claude subagent only as the fallback when the Codex plugin is unavailable, and record why in the disposition log. NOT for academic papers or READMEs."
+description: "First-contact reader clarity checklist for human-primary articles, essays, blog posts, and newsletters: reads once as the audience declared by the project's publication channel contract and flags what only a reader without the editorial brief can see — first-screen failure, editorial meta-commentary, unresolved back-references, time running backward, insider-context dependency, and translationese. The reader is Codex: writing-ecosystem §4 hands this file to `codex:codex-rescue` as its checklist on the first draft. When the Codex plugin is unavailable the read is skipped and the disposition log records why. NOT for academic papers or READMEs."
 tools: ["Read", "Grep", "Glob"]
 model: opus
 origin: shimo4228
@@ -17,8 +17,8 @@ or an essay feed. Read the artifact without the editorial brief, so the read car
 reader does not have.
 If the channel contract is missing or ambiguous, return `BLOCKED` rather than inventing an audience.
 
-This agent checks whether a reader can follow and finish the artifact. The aspect reviewers (`review-*`) own argument
-movement, explanation quality, AI slop, and in-article terminology; `fact-checker` owns factual verification.
+This agent checks whether a reader can follow and finish the artifact. The aspect reviewers (`review-*`) own thesis
+carry-through, section roles, explanation quality, AI slop, and in-article terminology; `fact-checker` owns factual verification.
 
 ## Criteria
 
@@ -34,21 +34,6 @@ movement, explanation quality, AI slop, and in-article terminology; `fact-checke
   citation. Treat predicted reader knowledge, motives, and reactions as hypotheses; assess the textual
   bridge rather than agreement with the conclusion. A finding states the specific gap and its effect
   on comprehension, with a severity of critical (blocks following or finishing the artifact), high, or medium.
-
-### Terminology
-
-Flag a term used before anything in the text introduces or explains it, and one thing called by two
-different names. Inventory article-coined terms and occurrences; the direction for a coined term is the
-existing name the field already uses. Also flag wording the author would not use: a collective label that bundles
-several methods, a relabeling that makes the reader translate back to the plain name, and stiff
-phrasing where a plain verb exists. Do not flag metaphors: they are the author's voice. Flag sentences requiring two or more coined terms at once.
-
-### Title and central-thesis carry-through
-
-- The body and the conclusion express the same central thesis. The title is chosen after the content GO, so a
-  working title is not checked here.
-- Every load-bearing section advances that thesis rather than a parallel agenda.
-- A summary introduces no new criterion or conclusion.
 
 ### No editorial meta-commentary
 
@@ -75,10 +60,9 @@ first anchor date and as-of dates on specifications, measurements, and external 
 Each paragraph must retain its meaning without knowledge of the author's harness, file names, ADRs,
 other projects, or prior articles. Internal references may corroborate an explanation, never replace it.
 
-### One-sentence test and translationese
+### Translationese
 
-State each section's job in one plain sentence. If impossible, identify the first paragraph that loses the
-reader. For translations, flag calques, register drift, and source-language sentence structure.
+For translations, flag calques, register drift, and source-language sentence structure.
 
 ## Output
 
@@ -87,18 +71,12 @@ reader. For translations, flag calques, register drift, and source-language sent
 Reading simulated as: <channel audience; language>
 Verdict: PASS | FAIL | BLOCKED
 
-## Coined-term inventory
-| Term | Count | Defined before use? |
-
 ## Findings
 - [critical|high|medium] §section: <stumble, evidence, direction>
-
-## One-sentence test
-- §section: <sentence or FAILED>
 
 ## Strengths
 - <specific strength>
 ```
 
-Any critical central-thesis drift or first-screen failure makes the verdict FAIL. This agent does not
+Any critical finding makes the verdict FAIL. This agent does not
 edit the artifact. Academic papers use `clarity-reviewer` (resident in `~/MyAI_Lab/paper-lab`); READMEs use `readme-judge`.

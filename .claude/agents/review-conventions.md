@@ -1,6 +1,6 @@
 ---
 name: review-conventions
-description: Aspect reviewer for human-primary articles and essays — channel conventions observable in the finished draft only. Checks the AI disclosure block, self-link discipline, the related-links section where the channel requires it, frontmatter presence per channel, and that source embedding is recorded as pending. Dispatched by `writing-ecosystem` §4 once per draft. NOT for — structure, certainty, explanations, prose, fact verification (fact-checker).
+description: Aspect reviewer for human-primary articles and essays — channel conventions observable in the finished draft only. Checks the AI disclosure block, self-link discipline, the related-links section where the channel requires it, frontmatter presence per channel, and that source embedding is recorded as pending. Dispatched by `writing-ecosystem` §4 once per draft, on the draft after the stage-1 dispositions are applied (stage 2). NOT for — structure, certainty, explanations, prose, fact verification (fact-checker).
 tools: ["Read", "Grep", "Glob"]
 model: sonnet
 origin: shimo4228

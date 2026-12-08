@@ -86,5 +86,6 @@ orchestrator が台帳で照合する。著者には聞かない。
 
 ## 出口
 
-台帳と選んだ方向を writing-ecosystem §2c（差分の collect-context）→ §2d（brief）に渡す。brief はこの skill の外で、
+台帳と選んだ方向を writing-ecosystem §2c（差分の collect-context）→ §2d（brief）に渡す。著者が記事にしないと言ったら、
+台帳⑥の「書かない」に発言を書いて止まる。brief はこの skill の外で、
 台帳から書く。

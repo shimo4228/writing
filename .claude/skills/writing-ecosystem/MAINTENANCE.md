@@ -2,6 +2,30 @@
 
 規則の理由と経緯。SKILL.md からはリンクしない。
 
+## レビューの 2 段・初見の読みの縮小・著者の語を動かした直し（§2b・§2d・§4、2026-12-08）
+
+plan は `docs/plans/review-chain-publishing-order.md`。
+
+- 出所: 2026-12-08、著者が観点別の Eval を出版の工程（企画・構成編集・文章編集・校閲・校正・専門チェック・表記統一表）と照らす
+  点検を頼み、報告の後に決定を一問ずつ選んだ。下の 1〜5 は著者の選択、6 は orchestrator の判断
+- 1. 2 段: 11/28 の稿で、構造 F1 が削った段落に確度 F4 と説明 F2 も指摘を出していた。`review-prose` 項目 7（表記）は書き直し前の版を
+  見ていた。語の自然さの読みを反映後の版に置いた理由（レビュー後の書き直しで入る語が多い）が文章と規約にも当たる。3 段
+  （構造だけ先）は通読までが長くなるので著者が選ばなかった
+- 2. 初見の読み: checklist から Terminology・Title and central-thesis carry-through・One-sentence test を外した（`review-prose` 項目 4〜6、
+  `review-structure` 項目 1・3 と重なる）。ADR-0013 の Review-when 1 は 11/21・11/23・11/28 が先取り 0 で文面上は当たるが、2 本は
+  Codex のモデルが未確認で、11/21 の Codex の 3 件は採用されて通読でも戻されていない。著者は外さず縮めると決めた
+- 3. 著者の語を動かした直し: 11/14 の著者判断（別立ての一覧で判断を仰がない）は保ち、採否を聞かない一覧にした。著者の選択肢には
+  「今のまま」と「著者の語は既定で動かさない」もあった
+- 4. 「書かない」の行と Spine の確認: 11/28 の処分記録に「Spine への個別の確認は取っていない」とあり、規約を実態に合わせた。
+  企画の関門を agent に持たせる案は出していない（`theme-reviewer` の退役と同じ理由）
+- 5. public-safety: note に `zenn_evidence.py` を広げる案を著者が「いらなくない？」と退けた。行を、誰が何を見るかに書き直した
+- 6. 本文内の矛盾を `review-explanation` 項目 2 に寄せた。`prose-clarity-reviewer` の description が Codex 不可時に Claude で代替すると
+  書いていて §4 と食い違っていたので、§4 に合わせた
+- 2 段目に渡した版を `drafts/<slug>/review-2.md` に写すのは、diff を読んだ別 process の指摘から足した（2 段目の report の行番号が
+  指す版が残らなかった）。著者が読んだ plan の文面には無い
+- 確かめていないこと: 2 段目が表記と語の通読指摘を減らすか。受け渡しに添えた箇所を著者が戻す件数。次の 2 本の
+  `drafts/<slug>.corrections.md` と `evals/read-through-log.md` で見る。添えた箇所の戻しが 0 の稿が 2 本続いたら、添えるのをやめるかを著者に聞く
+
 ## 学んだことは背景・議論の入口・公開での強さ（背骨 1・7、§2b・§2d・§3・§4、2026-11-29）
 
 経緯の正本は `docs/decision-history/0016-learned-material-as-background-and-discussion-entry.md`、衝突点の `file:line` は
