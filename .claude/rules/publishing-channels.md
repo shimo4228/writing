@@ -42,7 +42,7 @@ public-safety、channel の機械検査、著者の公開 GO で受け入れる�
 - source embedding: Zenn/Dev.toは検証済み主張をinline linkまたはReferencesへ、note/Substackは
   検証済みsourceを末尾へ、orchestratorが編入済み。確かめるのは機械検査と著者の通読
 - public-safety: 秘密は commit 時の secret scan が止める。個人pathは Zenn 稿で `npm run evidence`、ほかの channel では
-  orchestrator が `/Users/` を grep して 0 件を確かめる。未sanitized screenshot / raw log は著者の通読が見る
+  orchestrator がホームディレクトリの絶対pathを grep して 0 件を確かめる。未sanitized screenshot / raw log は著者の通読が見る
 
 `quality-gate` はこのprofileと上表の機械検査を集約する。reviewerを起動したり、文章を再判定
 したりしない。
