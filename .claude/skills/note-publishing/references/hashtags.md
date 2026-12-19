@@ -66,6 +66,7 @@ python3 -c "import json;d=json.load(open('$D/note.json'))['data'];print(d['publi
 
 | slug | 公開 | tags |
 |---|---|---|
+| memento-agent-memory | 2026-12-19 | #エージェントメモリ #CLAUDEmd #ClaudeDuet #メメント #クリストファーノーラン |
 | meditate-only-when-unhappy | 2026-11-28 | #瞑想 #仏教 #煩悩 #自由エネルギー原理 #仏教モダニズム |
 | convention-math-honest-cognition | 2026-11-23 | #瞑想 #仏教 #執着 #確率 #天気予報 #情報理論 #自由エネルギー原理 |
 | thinking-romanticism | 2026-11-21 | #瞑想 #上達 #暗黙知 #ポランニー #熟達 |

@@ -3,6 +3,18 @@
  "items": [
   {
    "kind": "essay",
+   "slug": "memento-agent-memory",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19 00:00",
+   "ja": {
+    "title": "『メメント』のように忘れる AI に、私は何のためにメモを渡していたのか",
+    "url": "https://note.com/sakamaki4228/n/n97873eb2ed26",
+    "platform": "note"
+   },
+   "en": null
+  },
+  {
+   "kind": "essay",
    "slug": "meditate-only-when-unhappy",
    "date": "2026-11-28",
    "published_at": "2026-11-28 00:00",

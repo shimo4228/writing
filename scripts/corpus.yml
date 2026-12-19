@@ -4,6 +4,12 @@
 # Zenn/Dev.to articles are NOT listed here — their source of truth is articles/*.md.
 
 essays:
+  - slug: memento-agent-memory
+    date: 2026-12-19
+    ja:
+      title: 『メメント』のように忘れる AI に、私は何のためにメモを渡していたのか
+      url: https://note.com/sakamaki4228/n/n97873eb2ed26
+      file: note/memento-agent-memory.md
   - slug: meditate-only-when-unhappy
     date: 2026-11-28
     ja:
