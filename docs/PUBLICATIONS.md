@@ -215,7 +215,7 @@ Japanese originals on Zenn; English editions on Dev.to, or as source in `article
 Japanese canonical on note, English edition on Substack; sources in `note/` and `substack/`.
 
 - **2026-12-19** JA: [『メメント』のように忘れる AI に、私は何のためにメモを渡していたのか](https://note.com/sakamaki4228/n/n97873eb2ed26) (note)
-  EN: —
+  EN: [My AI Forgets Like the Man in Memento. What Were My Notes For?](https://shimo4228.substack.com/p/my-ai-forgets-like-the-man-in-memento) (Substack)
 - **2026-11-28** JA: [悩みがないとき、私はあまり瞑想をしていない](https://note.com/sakamaki4228/n/n3774d47259ae) (note)
   EN: [When I Have No Troubles, I Do Not Meditate Much](https://shimo4228.substack.com/p/when-i-have-no-troubles-i-do-not) (Substack)
 - **2026-11-23** JA: [智慧と執着の手放しを、天気予報の採点から読み直す](https://note.com/sakamaki4228/n/n9394b2736f1d) (note)

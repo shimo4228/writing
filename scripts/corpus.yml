@@ -10,6 +10,10 @@ essays:
       title: 『メメント』のように忘れる AI に、私は何のためにメモを渡していたのか
       url: https://note.com/sakamaki4228/n/n97873eb2ed26
       file: note/memento-agent-memory.md
+    en:
+      title: My AI Forgets Like the Man in Memento. What Were My Notes For?
+      url: https://shimo4228.substack.com/p/my-ai-forgets-like-the-man-in-memento
+      file: substack/memento-agent-memory-en.md
   - slug: meditate-only-when-unhappy
     date: 2026-11-28
     ja:
