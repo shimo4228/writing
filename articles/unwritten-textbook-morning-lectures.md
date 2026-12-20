@@ -4,7 +4,7 @@ emoji: "📚"
 type: "tech"
 topics: ["claudecode", "claude", "aiagent", "fsrs", "adventcalendar"]
 published: true
-published_at: 2026-12-20 21:30
+published_at: 2026-12-20 21:35
 ---
 
 この記事は [Claude Code Advent Calendar 2026](https://qiita.com/advent-calendar/2026/claudecode) の記事です。
