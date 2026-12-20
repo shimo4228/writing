@@ -11,7 +11,11 @@
     "url": "https://zenn.dev/shimo4228/articles/unwritten-textbook-morning-lectures",
     "platform": "Zenn"
    },
-   "en": null
+   "en": {
+    "title": "Claude Code Has Delivered Me 80-Odd Morning Lessons, and I Never Built an App",
+    "url": "https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23",
+    "platform": "Dev.to"
+   }
   },
   {
    "kind": "essay",

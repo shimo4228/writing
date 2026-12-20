@@ -1063,7 +1063,7 @@
     },
     {
       "file": "articles-en/unwritten-textbook-morning-lectures.md",
-      "devto": null,
+      "devto": "https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23",
       "devto_tags": [
         "claudecode",
         "aiagents",
