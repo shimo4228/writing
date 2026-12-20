@@ -1060,6 +1060,17 @@
         "claude"
       ],
       "notes": "EN translation of Claude Code の harness 棚卸し、192項目を1枚の report と2回の判断に（EN稿の editor review/quality-gate/著者GO 後に投稿）"
+    },
+    {
+      "file": "articles-en/unwritten-textbook-morning-lectures.md",
+      "devto": null,
+      "devto_tags": [
+        "claudecode",
+        "aiagents",
+        "spacedrepetition",
+        "learning"
+      ],
+      "notes": "EN translation of Claude Code に毎朝講義を届けさせて80回あまり、アプリは作っていない（EN稿の review-prose / review-conventions・quality-gate・著者GO 後に投稿）"
     }
   ]
 }
