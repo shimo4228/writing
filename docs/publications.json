@@ -2,6 +2,18 @@
  "generated_by": "scripts/generate_article_index.py",
  "items": [
   {
+   "kind": "article",
+   "slug": "unwritten-textbook-morning-lectures",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20 21:20",
+   "ja": {
+    "title": "Claude Code に毎朝講義を届けさせて80回あまり、アプリは作っていない",
+    "url": "https://zenn.dev/shimo4228/articles/unwritten-textbook-morning-lectures",
+    "platform": "Zenn"
+   },
+   "en": null
+  },
+  {
    "kind": "essay",
    "slug": "memento-agent-memory",
    "date": "2026-12-19",

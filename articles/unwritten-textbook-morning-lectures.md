@@ -1,12 +1,13 @@
 ---
-title: "Claude Code に毎朝の講義を書いてもらう仕組みを、CLAUDE.md と skill で作った話"
+title: "Claude Code に毎朝講義を届けさせて80回あまり、アプリは作っていない"
 emoji: "📚"
 type: "tech"
-topics: ["claudecode", "claude", "学習", "fsrs", "adventcalendar"]
-published: false
+topics: ["claudecode", "claude", "aiagent", "fsrs", "adventcalendar"]
+published: true
+published_at: 2026-12-20 21:20
 ---
 
-この記事は Claude Code Advent Calendar 2026 の記事です。
+この記事は [Claude Code Advent Calendar 2026](https://qiita.com/advent-calendar/2026/claudecode) の記事です。
 
 LLM と話せば、どんな分野もその場で分かります。ただ、一週間後にその概念を自分で使えるかと聞かれると、使えません。分かったことと、身についたことは別でした。積み重ねるには、思い出すこと、間を空けてまた使うこと、外れた所を固め直すことが要ります。
 
@@ -187,4 +188,4 @@ gh repo create my-course --template shimo4228/unwritten-textbook --private --clo
 
 ---
 
-**この記事の書き方**: 本文は Claude（Claude Code）が書きました。素材は、公開リポジトリ unwritten-textbook の README、GUIDE、CLAUDE.md、APPROACH.md、SCHEDULE.md、evals/README.md、skill の文書、道具のコードです。この仕組みと決まりを作ったのは私で、それを Advent Calendar の記事にすると決めたのも私です。どの決まりを取り上げるかの案は Claude が出しました。体験として書いた文は、私がそれらの文書に書いた範囲です。引用とコードは、別のエージェントがリポジトリの原文と照らし合わせました。公開前に私が全文を読み、内容の責任は私が負います。
+**この記事の書き方**: 本文は Claude（Claude Code）が書きました。素材は、公開リポジトリ unwritten-textbook の README、GUIDE、CLAUDE.md、APPROACH.md、SCHEDULE.md、evals/README.md、skill の文書、スクリプトのコードです。この仕組みと決まりを作ったのは私で、それを Advent Calendar の記事にすると決めたのも私です。どの決まりを取り上げるかの案は Claude が出しました。体験として書いた文は、私がそれらの文書に書いた範囲です。引用とコードは、別のエージェントがリポジトリの原文と照らし合わせました。公開前に私が全文を読み、内容の責任は私が負います。
