@@ -237,7 +237,7 @@ Japanese canonical on note, English edition on Substack; sources in `note/` and 
   EN: [Once I Could See the Like Counts, I Stopped Saying What I Wanted to Say](https://shimo4228.substack.com/p/once-i-could-see-the-like-counts) (Substack)
 - **2026-10-18** JA: [瞑想で意識が完全に途切れたとき、何が「その人」をつないでいるのか](https://note.com/sakamaki4228/n/n51831ead08ca) (note)
   EN: [When Consciousness Fully Stops, How Does the Mind Return?](https://shimo4228.substack.com/p/when-consciousness-fully-stops-how) (Substack)
-- **2026-10-01** JA: [AGIが全てを飲み込むとしても、なぜ手を止めないのだろう](https://note.com/shimo4228/n/nf87f16b3b9c8) (note)
+- **2026-10-01** JA: [いずれ消えゆくとわかっていてもなお、なぜ手を止めないのだろうか](https://note.com/shimo4228/n/nf87f16b3b9c8) (note)
   EN: —
 - **2026-09-28** JA: [AI の文章は、なぜ宙に浮いて感じるのか](https://note.com/shimo4228/n/n97d77b49b1c8) (note)
   EN: [Why Does AI Writing Feel Like It's Floating?](https://shimo4228.substack.com/p/why-does-ai-writing-feel-like-its) (Substack)
