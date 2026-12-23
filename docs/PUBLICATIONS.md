@@ -10,7 +10,7 @@ Japanese originals on Zenn; English editions on Dev.to, or as source in `article
 ### 2026-12
 
 - **2026-12-20** [Claude の Artifact で毎朝の講義アプリを作った。中身は Claude Code が毎晩用意する](https://zenn.dev/shimo4228/articles/unwritten-textbook-morning-lectures)
-  EN: [Claude Code Has Delivered Me 80-Odd Morning Lessons, and I Never Built an App](https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23) · `claudecode` `claude` `aiagent` `fsrs` `adventcalendar`
+  EN: [I Built a Morning Lesson App as a Claude Artifact. Claude Code Prepares the Lessons Every Night](https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23) · `claudecode` `claude` `aiagent` `fsrs` `adventcalendar`
 
 ### 2026-11
 
