@@ -16,6 +16,8 @@ register、レビューの構成、機械検査、platform 形式、公開 hando
 
 Zenn の行は、2026-11-21 以降は既公開の記事を直すときにだけ使う（新規投稿はしない。Cadence and scheduling）。Dev.to は続ける。
 
+Qiita は行を持たない。Advent Calendar のように著者が指示したときだけ、Zenn 稿と同じ本文を載せる。本文の決まりは Zenn 行を当て、Qiita 用の本文（frontmatter なし、画像は外部 URL）は `drafts/<slug>/` に置き、公開と編集は著者のログインしたブラウザで行う（2026-12-20 と 12-24 の unwritten-textbook-morning-lectures が例）。
+
 path がどの行にも一致しない、または複数行に一致する場合、`writing-ecosystem` と
 `quality-gate` は推測せず BLOCKED を返す。
 
@@ -111,6 +113,7 @@ Zennの記事ページはhubへのリンクを`<a href>`として持たない（
 | 手段 | 手 | 手段の意味で使うとき |
 | 続ける | つづける | 地の文（「働き続ける」のような補助動詞を含む） |
 | 普段 | ふだん | 地の文 |
+| 入口 | 入り口 | 地の文 |
 
 ## Cadence and scheduling
 
