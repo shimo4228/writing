@@ -13,7 +13,7 @@
   （eval-foundations 原則 4: 上限を選ぶ判断は一つの目に残す）
 - **読む順は固定する**: channel contract（`.claude/rules/publishing-channels.md`）の該当行 → 承認済み brief → 稿。
   dispatch prompt に dossier の path があれば、`## インタビュー` 節を確度の一次資料として読む
-- **見ないもの（全員）**: 読者がどの語や前提をすでに持っているか（著者の通読）、事実・数値・引用・path の照合（`fact-checker`）、
+- **見ないもの（全員）**: 読者がどの語や前提をすでに持っているかの推測（著者の通読。語の出どころと、本文に導入があるかは見てよい）、事実・数値・引用・path の照合（`fact-checker`）、
   タイトル（`headline-craft`）
 - **重大度**: CRITICAL は読者への約束・事実・中心命題を壊すものだけ（`writing-ecosystem` の指摘の処分規律）。
   ほかは MEDIUM / MINOR。各観点の項目を「満たす / 満たさない」の二値で見て、満たさない項目だけを finding にする

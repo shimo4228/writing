@@ -42,7 +42,7 @@ pointer、`collect-context` が作る evidence dossier の順に限定して受�
 | **Write** | 本 skill「editorial brief と執筆フロー」 | 中心命題・記事の線・証拠選択・構成・執筆 | 初稿・改稿 |
 | **Title** | `headline-craft` skill | 「開かせる一行」の候補生成と、本文から切り離した初見読み・約束の監査 | 著者の内容 GO 後、quality-gate の前 |
 | **Review: 観点別** | `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` agent | 構造・確度・説明と証拠・文章と語・規約を 1 観点ずつ。総合評価は出さない | 1 段目（初稿）に構造・確度・説明、2 段目（1 段目の処分を反映した版）に文章と語・規約（全 channel） |
-| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は `prose-clarity-reviewer` agent） | brief を持たない読み手に見えるもの: 第一画面・内部文脈依存・遠い後方参照・時間の逆行・編集のメタ発言・直訳調と、矛盾・カテゴリのすり替え・帰属の誤り | 初稿のレビュー時（1 段目） |
+| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は `prose-clarity-reviewer` agent） | brief を持たない読み手に見えるもの: 語の読み取り表（本文の語を、本文からどう読んだか）・第一画面・内部文脈依存・遠い後方参照・時間の逆行・編集のメタ発言・直訳調と、矛盾・カテゴリのすり替え・帰属の誤り | 初稿のレビュー時（1 段目） |
 | **Review: 事実** | `fact-checker` agent | 事実主張の Web 検証と、code / path / 出力のローカル照合 | 初稿のレビュー時（1 段目） |
 | **Acceptance** | `quality-gate` skill | local contract の reviewer verdict と機械検査を集約 | 公開直前 |
 | **Publish** | project-local publishing skill | platform API / UI / schedule / corpus 更新 | 著者 GO 後 |
@@ -106,25 +106,38 @@ Central thesis: <台帳⑥で著者が選んだ方向を、この原稿が成立
 Entry bridge: <読者の出発点から、なぜ中心命題を考える意味があるかが伝わる場面・観察・問いを1〜2文で。既定は台帳②の 1 件目>
 Figure plan: <内容 GO の後に埋める。節 → 形（対比 / 流れ / 階層 / 2 軸 / 並列）→ 図の有無。並列は list のまま>
 Spine: <記事の線。形は題材から選ぶ（因果を追う / 比べる / 分ける / 問いを開いたまま進む。背骨 3）。段を順に書き、終点は著者の判断（決めたこと・決めなかったこと）。材料は台帳①②④と orchestrator の展開で、台帳の番号を段に割り付けない。2026-11-21 より前の brief では Causal spine>
+Insider terms:
+- <本文に残す内輪の語か前提>: <出どころ> → <読者の語・定着名に替える（替える語）/ 残して、初出で何を指すかを書く（その 1 句）>
 Selected evidence:
 - <evidence id>: <記事の線での役割。台帳②の出来事との対応>
 Out of scope:
 - <先頭に台帳⑥の捨てた方向、⑤の入らないと言われた記録。次に面白いがこの命題を進めない論点と、著者が学んで知っているが命題がその語なしに進む概念・学説（背骨 7）。記録や計測で確かめられる推論は、ここへ落とす前に著者へ聞く（背骨 4）。著者が通読で捨てた段落は聞き直さずに置く>
 ```
 
-読者が何を知っているかを確かめるのは著者の通読である。Entry bridge は既存の疑問への接続と、新しい疑問が
+Insider terms は、内輪の語と前提（対話や学んだ分野の中で意味が決まったもの）の扱いを書く欄で、書く前に作る — 著者も書き手も、
+意味を知っている語では読み直しても止まらない。読者が何を知っているかは推測せず、出どころで拾う。Central thesis・Entry bridge・Spine・
+Author's words の語と前提から、次に当たるものを全部挙げる: 対話・台帳・dossier で生まれた呼び名・短縮・言い回し（聞き手が作ったものを含む）/
+対話で既知として扱った固有名と出来事 / 学んだ分野の語で、channel の読者の界隈の定着名でないもの / 対話で合意しただけの前提。
+既定は外して Out of scope に置く（背骨 7）。聞き手が作った言い回しは残さず、著者の語か定着名で言う。残すのは、命題がその語なしに
+進まないものと著者の重要語（台帳①の ★）で、この欄に 1 件ずつ書く。読者の界隈の定着名は載せず、説明も足さない（背骨 2）。
+
+Entry bridge は既存の疑問への接続と、新しい疑問が
 生まれる入口の両方を含む。著者の体験も、その問いの意味を読者へ伝えるなら入口になる。
 
 実用 how-to では central thesis を「読者が得る一つの成果または判断則」としてよい。
 
 ### 3. Outline and draft
 
-導入は Entry bridge の場面・観察・問いで開く。執筆理由や背景は、読者を場面に置いた後に、その場面が
-要る分だけ書く。読者が共有していない前提は本文で補う。補う前に、その前提を要る語ごと外せるかを見る（背骨 7）。各 load-bearing section に Spine 上の役割を
+導入は Entry bridge の場面・観察・問いで開く。場面で開く稿も、第一画面のうちに何についての稿かを言う。執筆理由や背景は、
+読者を場面に置いた後に、その場面が要る分だけ書く。読者が共有していない前提は本文で補う。補う前に、その前提を要る語ごと外せるかを見る（背骨 7）。
+内輪の語と前提は brief の Insider terms の処置のとおりに書き、書いている間に対話や台帳から持ち込んだものは、同じ決まりで外すか
+Insider terms に足す。各 load-bearing section に Spine 上の役割を
 一つだけ割り当て、採用 evidence を紐付ける。並列の agenda を節として足さない。語・節の切れ目・時間・
 証拠の置き方は背骨の 2・5・6 に従う。本文は orchestrator の文章で書く。brief の Author's words と台帳は素材で、
 答えの順や言い回しをなぞって並べない（背骨 2・4）。読者を入れる場面、節の順、例、機序の説明は orchestrator が組み立て、
 記事の線の各段を自分の推論で展開する（声と強さは背骨 1: 評価の語は足さず、機序は支えのある範囲で断定する）。
+台帳①に ☆（著者が驚いた・面白がった発言）がある所は、何に対してか（何が予想と違ったか）と一緒に、発言の強さのまま書いてよい。
+機序の説明に畳んで消さない。☆ の無い所に足さず、強めない（背骨 1）。
 「ここで」「こうして」のような道案内を等間隔に置かない。執筆中に別の中心命題が現れたら混ぜずに停止し、editorial brief を
 再確認する（背骨 4）。out-of-scope は本文から外す — `details` に押し込むと、読者には本文の一部として届く。
 
@@ -162,7 +175,10 @@ out-of-scope を保持する。翻訳先の local contract へ route し直す�
 **初見の読み。** Claude と別系統のモデルが担う — 同じ系統の reviewer は orchestrator と同じ所を読み飛ばす（原則 3）。
 Codex plugin（openai/codex-plugin-cc）の `codex:codex-rescue` agent を background で起動し、[`references/first-contact-read.md`](references/first-contact-read.md)
 の文面をそのまま渡す（文面を毎回組み立てない。原則 8）。central thesis・spine・成功基準は渡さない — 答えを持って読むと
-「何をしたのか分からない」を検出できなくなる（経緯は ADR-0013）。中継役の agent が返ってこないときは、Codex 側の結果を
+「何をしたのか分からない」を検出できなくなる（経緯は ADR-0013）。Codex は checklist の前に、語の読み取り表（本文の語を挙げ、
+本文から読んだ意味と手がかりの文を書いた表）を返す。orchestrator はそのうち brief の Insider terms と台帳①の ★ の語、「手がかりなし」
+「取れない」の語を、台帳にある著者の意味と照らし、1 語ずつ「当たり / 外れ / 手がかりなし」を処分記録に書く（「取れない」は外れに数える。Codex に brief は渡さない）。
+中継役の agent が返ってこないときは、Codex 側の結果を
 `node ~/.claude/plugins/cache/openai-codex/codex/*/scripts/codex-companion.mjs status` → `result <job-id>` で取り出す。
 Codex が使えないときは Claude で代替せず、処分記録に「別系統の読み: なし（理由）」と書き、通読に渡すメッセージに 1 行で添える
 （同じ系統で埋めると、別系統の読みがあったように見える）。
@@ -242,6 +258,7 @@ note / Substack のエッセイは [`references/essay-figures.md`](references/es
   | カテゴリのすり替え（実行↔動機、順番づけ↔確率の近さ 等） | 常に採用検討 |
   | 概念・歴史的接続の過大主張、帰属の誤り | 常に採用検討 |
   | 専門語・学説の説明不足、説明を精密にする直し案（観点別・初見・fact-checker） | 足す前に、その語や話題を外して言えるかを試す。外せないときだけ、著者の理解として短く足す（背骨 7） |
+  | 語の読み取り表の「外れ」「手がかりなし」（初見） | 全件処分する。外す → 著者の語か定着名に替える → 初出で何を指すかを 1 句で書く、の順に試す。channel の読者の界隈の定着名は足さない（背骨 2） |
   | 文体規約違反（register 混在・意図外の常体） | 採用（意図的ブレイクと照合の上で） |
   | 構造再設計の提案 | orchestrator が採否を決め、理由を処分記録に書く |
 
