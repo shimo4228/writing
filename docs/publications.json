@@ -2,6 +2,22 @@
  "generated_by": "scripts/generate_article_index.py",
  "items": [
   {
+   "kind": "essay",
+   "slug": "after-become-somebody-went-away",
+   "date": "2026-12-27",
+   "published_at": "2026-12-27 00:00",
+   "ja": {
+    "title": "「何者かにならなければ」が、消えたあと",
+    "url": "https://note.com/sakamaki4228/n/n933306c985cb",
+    "platform": "note"
+   },
+   "en": {
+    "title": "After \"I Have to Become Somebody\" Went Away",
+    "url": "https://shimo4228.substack.com/p/after-i-have-to-become-somebody-went",
+    "platform": "Substack"
+   }
+  },
+  {
    "kind": "article",
    "slug": "unwritten-textbook-morning-lectures",
    "date": "2026-12-20",

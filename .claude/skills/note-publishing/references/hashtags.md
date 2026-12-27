@@ -66,6 +66,7 @@ python3 -c "import json;d=json.load(open('$D/note.json'))['data'];print(d['publi
 
 | slug | 公開 | tags |
 |---|---|---|
+| after-become-somebody-went-away | 2026-12-27 | #瞑想 #何者かになりたい #渇愛 #自由エネルギー原理 |
 | memento-agent-memory | 2026-12-19 | #エージェントメモリ #CLAUDEmd #ClaudeDuet #メメント #クリストファーノーラン |
 | meditate-only-when-unhappy | 2026-11-28 | #瞑想 #仏教 #煩悩 #自由エネルギー原理 #仏教モダニズム |
 | convention-math-honest-cognition | 2026-11-23 | #瞑想 #仏教 #執着 #確率 #天気予報 #情報理論 #自由エネルギー原理 |
