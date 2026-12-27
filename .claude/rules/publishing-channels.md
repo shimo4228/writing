@@ -35,6 +35,8 @@ public-safety、channel の機械検査、著者の公開 GO で受け入れる�
 - 初見の読み（Codex plugin の `codex:codex-rescue`、読み取り専用、文面は `writing-ecosystem/references/first-contact-read.md`）: 初稿への
   reportあり、または処分記録に「別系統の読み: なし（理由）」。FAILの根拠になったfindingと、カテゴリのすり替え・事実誤り・帰属の誤り、
   語の読み取り表の「外れ」と「手がかりなし」は全件処分済み
+- 引き算の読み（JP 稿のみ。Claude 1 本、読み取り専用、文面は `writing-ecosystem/references/subtraction-read.md`）: 1 段目の処分を反映した版への
+  report があり、候補は全件処分済み（削った文と移した文は処分記録に全文）。または処分記録に「引き算の読み: orchestrator が代行（理由）」
 - 語の自然さの読み（JP 稿のみ。Codex と Claude の 2 本、読み取り専用、文面は `writing-ecosystem/references/word-naturalness-read.md`）: 2 段目に渡した版への
   report が 2 本あり（片方が使えないときは処分記録に「語の自然さの読み（<モデル>）: なし（理由）」）。両方の候補は全件処分済み
 - `fact-checker`: INACCURATEとPARTIALLYは全件処分済み（訂正、または一次ソースで反証）
