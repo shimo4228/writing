@@ -18,6 +18,8 @@ Zenn の行は、2026-11-21 以降は既公開の記事を直すときにだけ�
 
 Qiita は行を持たない。Advent Calendar のように著者が指示したときだけ、Zenn 稿と同じ本文を載せる。本文の決まりは Zenn 行を当て、Qiita 用の本文（frontmatter なし、画像は外部 URL）は `drafts/<slug>/` に置き、公開と編集は著者のログインしたブラウザで行う（2026-12-20 と 12-24 の unwritten-textbook-morning-lectures が例）。
 
+Reader promise は媒体の外枠で、1 本ごとの読者と、その人にどう変わってほしいかは brief の Reader と Change が決める。
+
 path がどの行にも一致しない、または複数行に一致する場合、`writing-ecosystem` と
 `quality-gate` は推測せず BLOCKED を返す。
 
