@@ -1,52 +1,96 @@
 {
-  "evaluated_at": "2026-11-02T08:23:29Z",
-  "total_desc_words": 322,
+  "evaluated_at": "2026-12-28T11:00:47Z",
+  "total_desc_words": 439,
   "agents": {
     "devto-translator": {
       "path": ".claude/agents/devto-translator.md",
-      "desc_words": 9,
-      "body_lines": 112,
       "verdict": "Improve",
-      "reason": "Applied (agents-04): Phase 1 frontmatter rule now adds the `description:` the Dev.to contract requires (publishing-channels.md Dev.to contract); Phase 4 self-check reads the backbone rule and writing-ecosystem/references/style-diagnostics.md instead of 'writing-ecosystem の原則'; Phase 6 hands back to project-local writing-ecosystem instead of the nonexistent global workflow; self-check gains a frontmatter item. The 入力 section is left for docs/plans/deep-swimming-wozniak.md. desc_words is whitespace-counted and undercounts the Japanese description.",
-      "mtime": "2026-11-02T08:07:00Z"
+      "reason": "末尾の「エラーリカバリ」表（6 行）が、同じファイルの新しい決まりと食い違う。117 行は frontmatter を原文から写して title だけ訳せと言うが、30 行と 82 行は description と tags を必須にしている。残りの行も Phase 3・4 の言い直しか、書かなくてもできる対処なので、表ごと削る。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "applied",
+      "desc_words": 9,
+      "body_lines": 101
     },
     "editor": {
       "path": ".claude/agents/editor.md",
-      "desc_words": 72,
-      "body_lines": 180,
-      "verdict": "Keep",
-      "reason": "Description states scope (argument movement, explanation quality, AI slop, in-article terms), what it does not own (facts, code, paths, fixed terminology → fact-checker and the evidence script) and its dispatch point, matching the body. All body references exist; no suppression or over-constraint; split with essay-reviewer follows the channel table; a fresh-context review role that the main loop does not absorb.",
-      "mtime": "2026-11-02T08:05:07Z"
+      "verdict": "Retire",
+      "reason": "2026-11-14（commit 525f78f）に観点別レビュー 5 本（review-*）へ置き換えて削除済み。",
+      "status": "retired"
     },
     "essay-reviewer": {
       "path": ".claude/agents/essay-reviewer.md",
-      "desc_words": 68,
-      "body_lines": 134,
-      "verdict": "Improve",
-      "reason": "Applied (agents-02): the overload threshold '4 を超えていない' was a severity floor looser than writing-ecosystem's one-thesis rule (Genre shapes, brief 'Central thesis: 必ず一つ'); inverted to list every argument and flag any argument outside the causal spine. Section-length-by-importance replaced by backbone 5 (split by discoveries). Stale 'idea article' wording replaced with essay-channel wording; description gains the NOT-for line (fact-checker / title-reviewer / editor).",
-      "mtime": "2026-11-02T08:06:46Z"
+      "verdict": "Retire",
+      "reason": "2026-11-14（commit 525f78f）に観点別レビュー 5 本（review-*）へ置き換えて削除済み。",
+      "status": "retired"
     },
     "fact-checker": {
       "path": ".claude/agents/fact-checker.md",
-      "desc_words": 52,
-      "body_lines": 182,
       "verdict": "Improve",
-      "reason": "Applied (agents-03): extraction step 'Skip claims that are ... common knowledge / hypotheticals' silently dropped claims no other layer checks (writing-ecosystem assigns facts to reviewers only); inverted to list every claim and mark unverified ones ⚪ NOT CHECKED with a reason (new verdict word). Verification steps now cover LOW claims with at least one route instead of HIGH/MEDIUM only.",
-      "mtime": "2026-11-02T08:06:46Z"
+      "reason": "著者の経験の扱いが本文の中で割れている。33 行と 64 行は経験を一律に PERSONAL（照合の対象外）とするが、134 行からの節は「3 回回した」のような経験の回数と日付を記録に照らせと求める。33 行に従うと、照合すべき回数・日付と、著者の声で書かれた一般的な事実が PERSONAL に入って落ちる。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "applied",
+      "desc_words": 52,
+      "body_lines": 183
     },
     "prose-clarity-reviewer": {
       "path": ".claude/agents/prose-clarity-reviewer.md",
-      "desc_words": 85,
-      "body_lines": 96,
-      "verdict": "Improve",
-      "reason": "Applied (agents-01), description only: it presented a parallel Claude-subagent dispatch as the default, while writing-ecosystem §4 and ADR-0013 make Codex (`codex:codex-rescue`) the reader with this file as its checklist and the Claude subagent the fallback when the plugin is unavailable. Body unchanged; the path Codex reads is unchanged.",
-      "mtime": "2026-11-02T08:06:46Z"
+      "verdict": "Demote to skill",
+      "reason": "Claude の agent として起動する経路がもう無い。使い道は Codex に path で渡す checklist だけなのに、description 90 語（全 8 本の 529 語のうち）が毎セッションの agent 一覧に載り、Claude に委任できる役に見える。writing-ecosystem の references へ移せば、読み手（Codex）に届く中身は同じまま、一覧の負担と誤起動の余地が消える。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "applied",
+      "status": "retired",
+      "moved_to": ".claude/skills/writing-ecosystem/references/first-contact-checklist.md"
     },
     "title-reviewer": {
       "path": ".claude/agents/title-reviewer.md",
       "verdict": "Retire",
       "reason": "著者判断（2026-11-02）で退役。タイトルの候補と点検は headline-craft（初見読み §5・約束の監査 §6）に寄せた。Axis・Premise・Distinctness・語調の印・対抗案は headline-craft に無く、著者の判断で引き継がない。",
       "status": "retired"
+    },
+    "review-structure": {
+      "path": ".claude/agents/review-structure.md",
+      "verdict": "Keep",
+      "reason": "構造だけを見る 1 段目の観点で、ほかの 4 本と担当が重ならない。2026-12-28 の変更（Reader の出発点、〔仮〕の扱い）が項目 6 に入っていて、背骨 3・5・6 と Genre shapes の参照先もある。過積載の論点は 1 本でも挙げさせるので、指摘を抑える指示も無い。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "kept",
+      "desc_words": 82,
+      "body_lines": 22
+    },
+    "review-certainty": {
+      "path": ".claude/agents/review-certainty.md",
+      "verdict": "Keep",
+      "reason": "著者の発言と稿の強さを照らす役で、ほかの agent も本体の作業も代わりを持たない。項目 1・2・3・7 は現在の背骨 1・7 と合う。重大度を付けない「記録だけするもの」も、落とさずに処分記録へ残す形になっている。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "kept",
+      "desc_words": 82,
+      "body_lines": 27
+    },
+    "review-explanation": {
+      "path": ".claude/agents/review-explanation.md",
+      "verdict": "Keep",
+      "reason": "説明と証拠、本文内の矛盾を一つで受け持つ。直し方に「説明を足す」と「語を外す」の両方を書かせる点が背骨 7 と合い、参照する contract の節もある。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "kept",
+      "desc_words": 73,
+      "body_lines": 18
+    },
+    "review-prose": {
+      "path": ".claude/agents/review-prose.md",
+      "verdict": "Keep",
+      "reason": "文章と語を見る 2 段目の観点。Insider terms の処置（項目 6）と表記の表（項目 7）は現在の brief の欄と contract に合う。診断表は兆候があるときだけ読むので、本文も短い。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "kept",
+      "desc_words": 70,
+      "body_lines": 24
+    },
+    "review-conventions": {
+      "path": ".claude/agents/review-conventions.md",
+      "verdict": "Keep",
+      "reason": "AI 開示・self-link・関連リンク・frontmatter を contract から読んで照らし、値を複製していない。参照先の節はすべてある。項目が照合型なので sonnet で足りる。",
+      "mtime": "2026-12-28T11:00:47Z",
+      "outcome": "kept",
+      "desc_words": 71,
+      "body_lines": 18
     }
   }
 }

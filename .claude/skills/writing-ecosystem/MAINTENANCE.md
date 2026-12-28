@@ -291,3 +291,9 @@ plan は `docs/plans/review-chain-publishing-order.md`。
   稿を先に読ませ、使えないときは Claude で代替しない）、5（read-through-log を全 channel に）、6（総合評価の廃止）、7（方向は代理決定しない）。
   提案 3（ペルソナ読みを既定から外す）は、判定者の著者が同日に「外す」と決めた（ADR-0015 の 2026-11-14 注記）
 - 確かめていないこと: 5 本に分けたことで、著者の通読の指摘が減るか、処分の手間に見合うか。次の 3 本の read-through-log で見る
+
+## 初見の読みの checklist の置き場（references/first-contact-checklist.md、2026-12-28）
+
+- 棚卸しで `.claude/agents/prose-clarity-reviewer.md` から移した。Claude の agent として起動する経路が無く、Codex に path で渡すだけに
+  なっていたため。判定の内容は変えていない。この節より上と過去の記録にある `prose-clarity-reviewer` は、このファイルを指す
+- 背骨の原理を変える commit では、このファイルも一緒に確かめる（ADR-0014 Decision 3）

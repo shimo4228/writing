@@ -42,7 +42,7 @@ pointer、`collect-context` が作る evidence dossier の順に限定して受�
 | **Write** | 本 skill「editorial brief と執筆フロー」 | 中心命題・記事の線・証拠選択・構成・執筆 | 初稿・改稿 |
 | **Title** | `headline-craft` skill | 「開かせる一行」の候補生成と、本文から切り離した初見読み・約束の監査 | 著者の内容 GO 後、quality-gate の前 |
 | **Review: 観点別** | `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` agent | 構造・確度・説明と証拠・文章と語・規約を 1 観点ずつ。総合評価は出さない | 1 段目（初稿）に構造・確度・説明、2 段目（1 段目の処分を反映した版）に文章と語・規約（全 channel） |
-| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は `prose-clarity-reviewer` agent） | brief を持たない読み手に見えるもの: 語の読み取り表（本文の語を、本文からどう読んだか）・第一画面・内部文脈依存・遠い後方参照・時間の逆行・編集のメタ発言・直訳調と、矛盾・カテゴリのすり替え・帰属の誤り | 初稿のレビュー時（1 段目） |
+| **Review: 初見明瞭性（cross-model）** | Codex plugin の `codex:codex-rescue` agent（読み取り専用、checklist は [`references/first-contact-checklist.md`](references/first-contact-checklist.md)） | brief を持たない読み手に見えるもの: 語の読み取り表（本文の語を、本文からどう読んだか）・第一画面・内部文脈依存・遠い後方参照・時間の逆行・編集のメタ発言・直訳調と、矛盾・カテゴリのすり替え・帰属の誤り | 初稿のレビュー時（1 段目） |
 | **Review: 事実** | `fact-checker` agent | 事実主張の Web 検証と、code / path / 出力のローカル照合 | 初稿のレビュー時（1 段目） |
 | **Acceptance** | `quality-gate` skill | local contract の reviewer verdict と機械検査を集約 | 公開直前 |
 | **Publish** | project-local publishing skill | platform API / UI / schedule / corpus 更新 | 著者 GO 後 |
