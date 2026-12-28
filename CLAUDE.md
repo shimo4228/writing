@@ -38,7 +38,7 @@ Claude talks with the author, not article prose. For coding work such as `script
 
 ## Channel and format boundaries
 
-- Zenn: `articles/`; format and syntax are owned by `zenn-format`. No new Zenn articles since 2026-11-21 (author decision); only fixes to published ones
+- Zenn: `articles/`; format and syntax are owned by `zenn-format`. No new Zenn articles since 2026-11-21 (author decision) unless the author asks for one; otherwise only fixes to published ones
 - Dev.to: `articles-en/`; translation method is global `prose-translation`, platform conversion is `devto-translator`
 - note: `note/`（note 初出の JA 正本と、Zenn 記事の原文転載。転載の正本は `articles/`）
 - Substack EN translation: `substack/`
@@ -74,7 +74,8 @@ publishing skills below; the schedule.json schema is `.claude/refs/schedule-sche
 5. `npm run validate` and `npm run check:index`
 
 If article, `schedule.json`, or generated-index changes are committed, remind the user to push. An unpushed
-commit does not reach Zenn scheduling or the Dev.to cross-post job.
+commit does not reach Zenn. The Dev.to job posts from the local file, but its images load from GitHub `main`, so push
+before it runs.
 
 ## Public-repository safety
 

@@ -114,7 +114,8 @@ authorship-strategy ADR-0007 第2項の注記）。完了報告に「告知: 著
 ### 8. Commit and push boundary
 
 commit / pushはユーザーの明示依頼がある場合だけ行う。記事・schedule・索引をcommitした場合は、
-未pushだとZenn予約とDev.to jobが反映されないため、必ずpush状態を確認してユーザーへ伝える。
+未pushだとZennに届かず、Dev.toのjobは手元の稿を投稿するが画像（GitHubの`main`から読む）が欠けるため、
+必ずpush状態を確認してユーザーへ伝える。
 
 ## Failure behavior
 

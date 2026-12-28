@@ -53,7 +53,7 @@ LLM-as-judge の設計、別モデルによるレビュー、そして「レビ�
 
 ## どうやって書いているか
 
-記事は実セッションから、Claude Code とともに書いています。本文の下書き・レビュー（うち 1 つは別モデルである OpenAI の Codex による初見の読み）・ファクトチェック・翻訳・クロスポストは Claude Code が担い、中心命題と証拠を決め、公開を判断するのは著者です。公開済みの Zenn 記事はすべて、本文を Claude が書いたことを末尾の注記に書いています。Zenn はこのリポジトリと同期するので、過去の記事にも足しました。Dev.to の英語版を含むほかの媒体では、2026 年 10 月以降に公開した稿にだけ足しています。手順は、このリポジトリの `writing-ecosystem` スキル（`.claude/skills/` にあり、単体のスキルとしても公開しています）にあります。
+記事は実セッションから、Claude Code とともに書いています。本文の下書き・レビュー（別モデルである OpenAI の Codex による初見の読みを含む）・ファクトチェック・翻訳・クロスポストは Claude Code が担い、中心命題と証拠を決め、公開を判断するのは著者です。公開済みの Zenn 記事はすべて、本文を Claude が書いたことを末尾の注記に書いています。Zenn はこのリポジトリと同期するので、過去の記事にも足しました。Dev.to の英語版を含むほかの媒体では、2026 年 10 月以降に公開した稿にだけ足しています。手順は、このリポジトリの `writing-ecosystem` スキル（`.claude/skills/` にあり、単体のスキルとしても公開しています）にあります。
 
 - [媒体ごとの約束（publishing-channels.md）](.claude/rules/publishing-channels.md) — Zenn / Dev.to / note / Substack の読者・形式・レビュー・公開への受け渡し
 - [このリポジトリのスキル](.claude/skills/) と [エージェント](.claude/agents/) — 執筆の流れ、その受け入れゲートとレビュー担当、Zenn 形式、媒体への公開、公開後の計測
@@ -96,7 +96,7 @@ writing は、Tatsuya Shimomoto（shimo4228）がコーディングエージェ�
 
 このリポジトリがあるのは、文章が特定の公開プラットフォームの存続に依存しないようにするためです。記事の正本はここにある Markdown で、各プラットフォームはその写しです。`note/` と `substack/` の一部のアイデアエッセイは、正本を著者の [attention-not-self](https://github.com/shimo4228/attention-not-self) リポジトリに置くミラーです。`note/` のほかのファイルには Zenn 記事を note へそのまま転載した写しもあり、その正本は `articles/` にあります。リポジトリは CC0 で公開しています。
 
-基本的な事実: ライセンスは記事・翻訳・ツールを含めて CC0 1.0 です。構成は Markdown の記事（`articles/` が Zenn 向けの日本語原稿、`articles-en/` が Dev.to 向けの英語版、`note/` が日本語のエッセイと note への転載、`substack/` が英語のエッセイ）、uv で動かす Python スクリプト、プレビューと frontmatter の検証に使う Node.js の zenn-cli です。状態は継続中で、人の手で管理しています。記事は公開のたびに加わり、全件の索引 `docs/PUBLICATIONS.md` は生成物で、手では編集しません。引用には DOI を使わず、[CITATION.cff](CITATION.cff) が Software Heritage のスナップショット識別子を指します。読むこととプレビューに有料の鍵は要りません。`scripts/` の Dev.to クロスポストには著者の Dev.to API キーが要り、反響メトリクスのスナップショットも Dev.to の行に同じキーを使います。`.claude/` には現役の執筆ハーネスがあります。`writing-ecosystem` スキル、レビュー用エージェント（editor・essay-reviewer・prose-clarity-reviewer・fact-checker）、quality-gate と公開用のスキル、`.claude/rules/publishing-channels.md` の媒体ごとの約束です。
+基本的な事実: ライセンスは記事・翻訳・ツールを含めて CC0 1.0 です。構成は Markdown の記事（`articles/` が Zenn 向けの日本語原稿、`articles-en/` が Dev.to 向けの英語版、`note/` が日本語のエッセイと note への転載、`substack/` が英語のエッセイ）、uv で動かす Python スクリプト、プレビューと frontmatter の検証に使う Node.js の zenn-cli です。状態は継続中で、人の手で管理しています。記事は公開のたびに加わり、全件の索引 `docs/PUBLICATIONS.md` は生成物で、手では編集しません。引用には DOI を使わず、[CITATION.cff](CITATION.cff) が Software Heritage のスナップショット識別子を指します。読むこととプレビューに有料の鍵は要りません。`scripts/` の Dev.to クロスポストには著者の Dev.to API キーが要り、反響メトリクスのスナップショットも Dev.to の行に同じキーを使います。`.claude/` には現役の執筆ハーネスがあります。`writing-ecosystem` スキル、レビュー用エージェント（観点別の `review-*` 5 本と fact-checker）、quality-gate と公開用のスキル、`.claude/rules/publishing-channels.md` の媒体ごとの約束です。
 
 具体例: `npm run generate:index` は、`articles/*.md` の frontmatter、`scripts/schedule.json`、`scripts/corpus.yml`、`scripts/reading_paths.yml` から `docs/PUBLICATIONS.md` と README の読書経路（`reading-paths` マーカーの間）を作り直します。`npm run check:index` はどちらかが古いとエラーで終わるので、索引と読書経路のブロックを手で編集することはありません。「著者のほかの仕事」のリンクは人の手で選んでいます。
 
