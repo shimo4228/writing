@@ -23,6 +23,7 @@ Status 欄と日付つき注記もその日の状態。新しい判断は旧記�
 | [0015](0015-persona-read-loop-before-freeze.md) | Zenn 稿の構造凍結前に、記事ごとのペルソナ読みで見せ方を改稿するループを置く | 2026-10-09 |
 | [0016](0016-learned-material-as-background-and-discussion-entry.md) | 学んだことを背景に置く原理を背骨に足し、考えが材料の稿に議論の入口を置いた | 2026-11-29 |
 | [0017](0017-insider-terms-by-provenance-and-term-reading-table.md) | 内輪の語を書く前に出どころで拾い、初見の読みに語の読み取り表を足した | 2026-12-27 |
+| [0018](0018-reader-and-change-decided-by-author.md) | 誰に読んでもらうかと、どう変わってほしいかを、書く前に著者が決めることにした | 2026-12-28 |
 
 ## Template
 
