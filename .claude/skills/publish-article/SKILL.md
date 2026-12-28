@@ -113,7 +113,8 @@ authorship-strategy ADR-0007 第2項の注記）。完了報告に「告知: 著
 
 ### 8. Commit and push boundary
 
-commit / pushはユーザーの明示依頼がある場合だけ行う。記事・schedule・索引をcommitした場合は、
+検査（`npm run validate`と`npm run check:index`）を通した変更は、確認を待たずcommitしてよい。pushは著者の指示を待つ。
+記事・schedule・索引をcommitした場合は、
 未pushだとZennに届かず、Dev.toのjobは手元の稿を投稿するが画像（GitHubの`main`から読む）が欠けるため、
 必ずpush状態を確認してユーザーへ伝える。
 

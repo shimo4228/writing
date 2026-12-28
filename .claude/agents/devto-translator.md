@@ -65,7 +65,7 @@ EN 稿が参照する図は英語版の PNG にする（`devto_crosspost.py` は
 ### Phase 3: カバー画像（手動運用）
 
 1. `images/covers/{slug}.png` が既に存在するか確認する
-2. 存在しない場合は**手動生成を促す**（Gemini 等でユニークな画像を作り `images/covers/{slug}.png` に置く）。カバーなしでも投稿は可能
+2. 存在しない場合は、完了報告に「カバーなし」と書き、skill: `cover-art` で作るよう促す（原版と DEV 用の切り出しは同 skill が持つ）。カバーなしでも投稿は可能
 3. 画像がある場合のカバー URL: `https://raw.githubusercontent.com/shimo4228/writing/main/images/covers/{slug}.png`（`post` 実行時にファイルが存在すれば自動参照される）
 
 ### Phase 4: セルフチェック
@@ -74,7 +74,7 @@ EN 稿が参照する図は英語版の PNG にする（`devto_crosspost.py` は
 
 1. **コードブロック完全性**: 原文と翻訳文のコードブロック数が一致するか
 2. **リンク完全性**: すべての URL・画像パスが保持されているか（Zenn 内リンクは Dev.to 版へ置換済みか、図は `-en.png` を指しているか）
-3. **用語一貫性**: 用語集の用語が正しく使われているか
+3. **用語一貫性**: Phase 1 の term-lock 表で決めた訳語が、全文で同じ形で使われているか
 4. **AI slop 検出**: 背骨（`.claude/rules/writing-principles.md`）を使い、兆候があるときだけ `writing-ecosystem/references/style-diagnostics.md` を読む
 5. **技術的正確性**: 技術用語が正しく訳されているか
 6. **frontmatter**: `description:` と `tags:`（最大 4）がある
