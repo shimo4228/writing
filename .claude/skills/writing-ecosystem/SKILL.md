@@ -1,6 +1,6 @@
 ---
 name: writing-ecosystem
-description: 人間向け記事・エッセイ・ブログポスト・ニュースレターの唯一の執筆 orchestrator。project の publication channel contract を読み、中心命題 1 つの editorial brief、記事の線、証拠の選択と除外、構成、執筆、観点別レビュー、著者の内容 GO、タイトル、quality-gate までを統括する。Use when — 「この記事を書いて」「このテーマでエッセイにして」「原稿の論点を一つに絞って構造改稿して」のような新規執筆・全体改稿・全文の別 channel 展開。NOT for — 一文や段落だけの翻訳（→ prose-translation）、title だけ（→ headline-craft）、SNS の告知・断片（→ social-post）、公開 thread 返信（→ public-comment）、AI 向け docs、README、paper、媒体固有の公開操作。
+description: 人間向け記事・エッセイ・ブログポストの唯一の執筆 orchestrator。project の publication channel contract を読み、中心命題 1 つの editorial brief、記事の線、証拠の選択と除外、構成、執筆、観点別レビュー、著者の内容 GO、タイトル、quality-gate までを統括する。Use when — 「この記事を書いて」「このテーマでエッセイにして」「原稿の論点を一つに絞って構造改稿して」のような新規執筆・全体改稿・全文の別 channel 展開。NOT for — 一文や段落だけの翻訳、題だけ、SNS、公開 thread の返信、AI 向け docs、README、paper、公開操作。
 compatibility: Designed for Claude Code (or similar agent products). Orchestrates the review agents under <project>/.claude/agents/.
 user-invocable: true
 origin: shimo4228
@@ -8,7 +8,7 @@ origin: shimo4228
 
 # writing-ecosystem — 人間向け執筆の手順
 
-人間読者向けコンテンツ（記事・エッセイ・ブログポスト・ニュースレター）を書く手順と、関わる skill・agent の
+人間読者向けコンテンツ（記事・エッセイ・ブログポスト）を書く手順と、関わる skill・agent の
 役割分担の正本。
 
 **書き始める前に `~/MyAI_Lab/writing/.claude/rules/writing-principles.md`（執筆の背骨: 著者の方針と原理 7 本）を読む。**
@@ -189,13 +189,12 @@ Codex が使えないときは Claude で代替せず、処分記録に「別系
 （同じ系統で埋めると、別系統の読みがあったように見える）。
 
 **引き算の読み（JP 稿）。** 1 段目の処分を反映した稿を、削ることと移すことだけを見る読み手に 1 回読ませ、候補を
-orchestrator が処分してから 2 段目に渡す。1 段目の指摘は足す向きに働くので、反映した直後の稿がいちばん長く、言い直しが多い。
+orchestrator が処分してから 2 段目に渡す。
 字数の目標は置かず、削った文は処分記録に残して著者が戻せるようにする。
-文面と回し方は [`references/subtraction-read.md`](references/subtraction-read.md)。
+理由・文面・回し方は [`references/subtraction-read.md`](references/subtraction-read.md)。
 
 **語の自然さの読み（JP 稿）。** 2 段目に渡した版を、Codex と Claude に同じ文面で
-語の使い方だけを 1 回ずつ読ませ、両方の候補を合わせて処分する。観点の多いレビューは語の転用を読み流し、語を列挙しても
-拾えるのはその周りだけになる。文面と回し方は [`references/word-naturalness-read.md`](references/word-naturalness-read.md)。
+語の使い方だけを 1 回ずつ読ませ、両方の候補を合わせて処分する。理由・文面・回し方は [`references/word-naturalness-read.md`](references/word-naturalness-read.md)。
 
 採用した指摘は段ごとに orchestrator が反映し（回数と戻り条件は下の処分規律）、out-of-scope が本文へ戻っていないことと、
 2 段目の処分を確認してから著者が本文を通読し、**内容 GO** を出す。通読に渡すメッセージには、レビューに従って著者の語を
@@ -221,7 +220,7 @@ note / Substack のエッセイは [`references/essay-figures.md`](references/es
 - **表記の持ち越し**: 稿の中の表記ゆれをどちらかに決めたら、channel contract の「表記」の表に 1 行足す（次の稿の reviewer と翻訳に
   届く唯一の層）。著者が通読で表記を直したときも足す
 - **著者の通読指摘は種類への指摘**: 1 箇所を指摘されたら、同じ型を全文から探して直す
-- **レビューの回数**: 観点別レビュー 5 本・初見の読み（Codex）・引き算の読み・語の自然さの読みは 1 本の稿に各 1 回（1 段目は初稿に、引き算の読みは 1 段目の処分を反映した版に、2 段目は引き算の処分も反映した版に）。
+- **レビューの回数**: 観点別レビュー 5 本・初見の読み（Codex）・引き算の読み・語の自然さの読みは 1 本の稿に各 1 回。
   2 段目は 1 段目の反映を確かめる読みではなく、別の観点の 1 回目である。レビュー修正を確かめるのは著者の通読で、reviewer ではない。修正を reviewer に読み
   直させると、読むたびに新しい指摘が生まれて終わらず、限定句と段落分割が積もって本文が
   防御的になる
@@ -325,7 +324,6 @@ fact-check で確定した一次資料を、**本文の出典セクションに�
 |---|---|
 | 実用記事 / チュートリアル | Entry bridge の直後に、読者が何を得るかを言う。主要節ごとにコードか端末出力を置く。締めは著者の判断で終える（背骨 3） |
 | エッセイ / オピニオン | 題材の線に合う形で書く。1 節 1 論点、意見を支える実例を置く。下の 4 段構成は型の一つ |
-| ニュースレター | 最初の 1 画面を強くする。近況の羅列にせず洞察を混ぜる。節ラベルで走査可能にする |
 
 ### エッセイの 4 段構成（Hero's Journey 型）
 

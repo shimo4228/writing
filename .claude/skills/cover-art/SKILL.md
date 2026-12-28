@@ -124,10 +124,9 @@ done
 
 - **alt**: 題と重なるだけの飾りなら空にする。本文の具体物を示す画像なら、その画像が記事について伝えることを
   1 文で書く（見た目の逐語説明にしない）。入力欄がある媒体では入れる（Substack は画像のメニューから編集できる）
-- **AI 開示**: AI で生成した画像を使うとき、本文末尾の AI 開示に画像の 1 文を足すかを著者に聞く。開示の型
-  （`.claude/skills/writing-ecosystem/references/publication-procedures.md`）の枠に画像の項目は無く、内容 GO 後の本文に
-  触れるので著者が決める。足すときの例（illustrative）: 「見出し画像は <ツール名> で生成し、描くものと構図は私が
-  選びました。」
+- **AI 開示**: AI で生成した画像を使ったら、本文末尾の開示に、使った道具と著者が選んだことを 1 文書く。開示の型は
+  `.claude/skills/writing-ecosystem/references/publication-procedures.md`。例（illustrative）: 「見出し画像は <ツール名> で
+  生成し、描くものと構図は私が選びました。」
 
 ## 則の強さ
 
