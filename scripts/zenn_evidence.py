@@ -10,7 +10,7 @@ fresh-context reviewers and the author. There is no exit 1.
 Canonical sources for the values checked here:
 
 - ``.claude/rules/publishing-channels.md`` — channel table, Zenn frontmatter,
-  Zenn-specific syntax, Related links
+  Related links
 - ``.claude/skills/zenn-format/SKILL.md`` — frontmatter fields, emoji / topics,
   code blocks, images, links, message blocks
 - ``.claude/skills/writing-ecosystem/references/publication-procedures.md`` —
