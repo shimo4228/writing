@@ -170,7 +170,8 @@ out-of-scope を保持する。翻訳先の local contract へ route し直す�
 [`references/review-output-format.md`](references/review-output-format.md)）。観点を一つの agent にまとめると、観点どうしと全体の
 判断が滲む（eval-foundations 原則 5）。記事全体の判断は著者の通読が持つ（原則 4）。dispatch prompt には稿の path、channel、
 承認済み brief の path、dossier の path（末尾の `## インタビュー` 節が確度照合の一次資料）、AI が本文を生成したかを書く。
-同じ段の agent には同じ文面を渡し、ほかの agent の結果は渡さない。全 channel で 5 本を回す（channel の違いは各 agent が contract の該当行から読む）。
+同じ段の agent には同じ文面を渡し、ほかの agent の結果は渡さない。JP 稿は全 channel で 5 本を回す（channel の違いは各 agent が contract の該当行から読む）。EN 訳で回す本数は contract の
+Shared acceptance profile が持つ。
 
 **事実。** `fact-checker` の dispatch prompt には証拠台帳と一次資料の path（repo、出力ファイル）を名指しで渡す — code / path / 出力の
 照合はこの agent が持ち、観点別レビューは判断だけを持つ。著者の発言から来た文でも、外の世界についての一般的な事実（用語の対応、
