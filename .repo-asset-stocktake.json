@@ -1,165 +1,110 @@
 {
-  "evaluated_at": "2026-11-02T08:08:24Z",
+  "evaluated_at": "2026-12-28T11:01:27Z",
   "repo": "/Users/shimomoto_tatsuya/MyAI_Lab/writing",
   "assets": [
     {
+      "path": "scripts/animate_figure.py + scripts/tests/test_animate_figure.py",
+      "consumer": "essay-figures.md の 1 行だけ直す。著者が通勤学習の講義で使う元の道具は別の場所にあり、影響しない（MAINTENANCE.md:141 に、版が二つに分かれているとある）。",
+      "verdict": "Retire",
+      "reason": "SVG の図を GIF や動画にする道具で、使う工程がもう無い。2026-11-21 に著者が図を静止画の PNG にすると決め、規約から GIF の工程を外した。公開済みの GIF 6 枚は images/ にあり、この道具を消しても表示は変わらない。作り直したくなったら git の履歴から戻せる。",
+      "action": "deleted (git history keeps it)"
+    },
+    {
+      "path": "docs/translation-glossary.json",
+      "consumer": "devto-translator の手順 1 行。残したい訳語（例: 半自動 → semi-automated）があれば Keep を選ぶ。",
+      "verdict": "Retire",
+      "reason": "Dev.to 用の英訳で読む用語集だが、中身は 2026-02 の 16 語のままで、翻訳の判断を助けていない。GitHub・TypeScript・Zenn のような固有名は訳さない、テスト駆動開発は TDD と訳す、といった、指示しなくても同じ訳になる語がほとんど。いまの用語の決まりは publishing-channels.md の「表記」の表が持ち、翻訳もそれに従うと書いてある。",
+      "action": "deleted (git history keeps it)"
+    },
+    {
+      "path": "scripts/publish.log.disabled + planning/plans/*-graceful-moth.md.disabled",
+      "consumer": "なし。",
+      "verdict": "Retire",
+      "reason": "前回までの棚卸しで無効にしたまま残っている 2 ファイル。どちらも git の管理外なので消すと戻せず、著者の手で消す操作だけが残っている。1 つは 2026-04 で止まった投稿ログ（90 KB）、もう 1 つは同じフォルダの myai-lab-contem-graceful-moth.md の複製。",
+      "action": "pending (author deletes: untracked)"
+    },
+    {
       "path": "llms-full.txt",
-      "consumer": "LLM crawler / DeepWiki (linked from README.md:90, llms.txt)",
-      "reachability": "linked from README / llms.txt; no in-repo code consumer",
+      "consumer": "公開 repo の AI 向け説明。ほかのファイルはリンクするだけで、壊れる参照はない。README.md:99 にも同じ古い agent 名があり、そちらは docs source の担当。",
       "verdict": "Update",
-      "reason": "Publishing cadence said 2–3 per week (:32, :106) against the 2026-10-22 floor of one Zenn article per week in publishing-channels.md; the pipeline line (:82) lacked the Zenn persona-read loop before structural freeze (docs-06 folded in)",
-      "action": "updated (:32 and :106 rewritten to the weekly floor with the March 2026 history kept; :82 gained the persona-read-loop step)"
+      "reason": "AI 検索向けの llms-full.txt が、もう無いレビュー体制を説明している。削除済みの agent（editor、essay-reviewer）を使うと書き、投稿ペースも 32 行目が「Zenn 週 1 本以上」、106 行目が「11-21 以降 Zenn の新規投稿なし」で食い違う。前回の棚卸しで直した所がまたずれたので、最新の名前に書き換えるだけでなく、変わりやすい内訳を消して .claude/ への案内に置き換えるのがよい。",
+      "action": "updated"
     },
     {
-      "path": ".github/workflows/notify-site.yml",
-      "consumer": "CI (push of docs/publications.json → repository_dispatch to shimo4228.github.io)",
-      "reachability": "fires on push; 3 runs since 2026-10-18, all no-op because SITE_DISPATCH_TOKEN is not set",
+      "path": "llms.txt",
+      "consumer": "ほかのファイルからの依存はない。llms-full.txt・README.md:99 の同じずれとまとめて直すとそろう。",
       "verdict": "Update",
-      "reason": "Workflow fires but exits without dispatching; the site also rebuilds daily by cron. Register the token or retire the workflow — author decision",
-      "action": "pending (author operation: register SITE_DISPATCH_TOKEN or retire)"
-    },
-    {
-      "path": "docs/note-pipeline.md",
-      "consumer": "human-navigation (CLAUDE.md:45, publishing-channels.md, note-publishing skill)",
-      "reachability": "linked from CLAUDE.md and .claude/rules/publishing-channels.md",
-      "verdict": "Update",
-      "reason": "Opening described a live daily 09:00 launchd runner that was never registered; operation has been manual since the 2026-09-13 author decision",
-      "action": "updated (paragraph after :8 states the current manual operation; runner sections read as enablement steps)"
-    },
-    {
-      "path": "scripts/note_daily.sh + scripts/note_daily_prompt.md",
-      "consumer": "launchd (never registered)",
-      "reachability": "0 runs; referenced only from docs/note-pipeline.md and note-publishing SKILL.md:225-226",
-      "verdict": "Keep",
-      "reason": "Retire was offered with Keep as the alternative; the author chose assets-03 (document the manual operation) over retiring the runner, which keeps it for future enablement",
-      "action": "skipped (author chose assets-03; runner kept)"
-    },
-    {
-      "path": ".claude/skills/session-theme-mining/pyproject.toml",
-      "consumer": "tool-invocation (uv / ruff / pytest for session-theme-mining)",
-      "reachability": "live; only the ruff comments pointed at paths absent from this repo",
-      "verdict": "Update",
-      "reason": "Comments at :30, :33-34 cited root ruff.toml, ADR-0056 and .claude/verify.md, which live in ~/.claude (claude-harness), not in this repo",
-      "action": "updated (comments now name ~/.claude/ruff.toml, claude-harness ADR-0056, ~/.claude/.claude/verify.md; settings unchanged)"
+      "reason": "AI 向けの案内 llms.txt の 41 行目が、削除済みの agent（editor、essay-reviewer）を「この repo にある review agent」として挙げている。個々の名前を消してフォルダへの案内にすれば、agent を入れ替えるたびに直さずに済む。",
+      "action": "updated"
     },
     {
       "path": ".claude/settings.local.json",
-      "consumer": "Claude Code permissions (git-ignored)",
-      "reachability": "loaded every session; all 5 allow entries are stale or over-broad",
+      "consumer": "同じ形のコマンドは、次から確認か自動判定を通るようになる。",
       "verdict": "Update",
-      "reason": "Allow entries cover a disabled claude-mem MCP tool, three one-off python3 -c commands and a broad Bash(python3 -c ' *) grant; permission edits are human operations",
+      "reason": "この Mac だけの権限設定に、前回指摘した古い許可が 5 件そのまま残っている。うち `Bash(python3 -c ' *)` は、python3 -c で始まるほぼ任意のコードを確認なしで通す広い許可。残りは一度きりのコマンド 3 件と、claude-mem の道具 1 件。権限の変更は人間の操作なので、著者が消す。",
       "action": "pending (author edits permissions)"
     },
     {
-      "path": "images/zed-md-preview-tight-lineheight.png",
-      "consumer": "article image",
-      "reachability": "0 inbound references",
-      "verdict": "Retire",
-      "reason": "Added 2026-07-18 as Zed article material but the published article never used it; 576 KB with no reader",
-      "action": "soft-deleted (moved to archive/images/; git history keeps it)"
-    },
-    {
-      "path": "articles-en/{claude-code-claudemd-hierarchy,claude-code-crosspost-cli,claude-code-japanese-mcp,claude-code-multi-llm,claude-code-skill-cleanup,claude-code-zed-setup,claude-code-zenn-lint-hooks,prh-nodejs20-regex-error}.md + images/covers/<same slugs>.png",
-      "consumer": "public corpus / Dev.to cover",
-      "reachability": "0 inbound; JP originals removed 2026-02-22 (ba2a346); absent from docs/PUBLICATIONS.md",
-      "verdict": "Retire",
-      "reason": "EN orphans of 8 JP articles withdrawn on 2026-02-22; the index uses JP frontmatter as membership, so nothing reaches them; their dead JP rows in scripts/schedule.json pointed at missing files",
-      "action": "soft-deleted (16 files moved to archive/articles-en/ and archive/images/covers/; 8 dead articles/<slug>.md rows dropped from scripts/schedule.json)"
-    },
-    {
-      "path": "note/context-severance-brainstorm.md",
-      "consumer": "note essay corpus",
-      "reachability": "absent from scripts/corpus.yml and docs/PUBLICATIONS.md; named only as metadata in note/ideation-pharmacology.md:106,231",
-      "verdict": "Retire",
-      "reason": "Unpublished note draft committed 2026-08-12 into the published-only note/ folder (CLAUDE.md:5)",
-      "action": "soft-deleted (moved to drafts/; the path mentions in note/ideation-pharmacology.md:106,231 are left as historical metadata)"
-    },
-    {
-      "path": "note/ideation-pharmacology.note-paste.md",
-      "consumer": "note paste intermediate",
-      "reachability": "0 inbound references",
-      "verdict": "Retire",
-      "reason": "Copy of note/ideation-pharmacology.md minus the H1 and one rule; render_note_assets.sh builds the paste HTML from the canonical file, and the .note-paste.html stays",
-      "action": "soft-deleted (moved to archive/note/)"
-    },
-    {
-      "path": "planning/plans/users-shimomoto-tatsuya-myai-lab-contem-graceful-moth.md",
-      "consumer": "private plan store (git-ignored)",
-      "reachability": "byte-identical duplicate of planning/plans/myai-lab-contem-graceful-moth.md",
-      "verdict": "Retire",
-      "reason": "Duplicate (cmp identical, 9876 bytes); harness RFC-0033 records both copies — planning/plans/*.md now counts 10 instead of 11",
-      "action": "soft-deleted (renamed to .disabled in the main checkout; untracked)"
-    },
-    {
-      "path": "scripts/publish.log.disabled",
-      "consumer": "none",
-      "reachability": "0 writers and 0 readers; git-ignored by .gitignore:45",
-      "verdict": "Retire",
-      "reason": "Soft-deleted in the 2026-08-27 stocktake; real deletion is the human step that remains",
-      "action": "pending (author deletes the file)"
+      "path": ".notes/TASKS.md",
+      "consumer": "T2 が指す .notes/handoff-essay-rebuild-2026-08-12.md は記録としてそのまま。",
+      "verdict": "Update",
+      "reason": "保留タスクの表に、前提が消えた 2 件が残っている。T3 は mechanical_checks.py の修正だが、その script は削除済み。T2 は旧ハーネス（ADR-0008）の試運転を兼ねた「欲望枯渇エッセイ」の作り直しで、そのハーネスは解体され、エッセイは日英とも公開済み。台帳から落とすのは著者の判断。",
+      "action": "pending (author decides: untracked ledger)"
     },
     {
       "path": ".repo-asset-stocktake.json",
-      "consumer": "repo-asset-stocktake changed mode",
-      "reachability": "read by the next stocktake run; git-ignored by .gitignore:34, force-added at commit",
+      "consumer": "repo-asset-stocktake の changed mode だけが読む。",
       "verdict": "Update",
-      "reason": "Previous ledger (2026-08-27) pointed at the deleted docs/CODEMAPS/* and missed notify-site.yml, docs/publications.json, the note runner, zenn_evidence.py and session-theme-mining",
-      "action": "updated (rewritten from the 2026-11-02 run)"
+      "reason": "この棚卸しの台帳が 2026-11-02 時点のままで、その後に増えた・決着した物が載っていない。次回の差分だけの棚卸しが正しく動くよう、承認後の結果で書き直す。",
+      "action": "updated"
     },
     {
-      "path": "docs/plans/ (37 plans with 0 inbound)",
-      "consumer": "public decision record",
-      "reachability": "0 links and 0 commit-body mentions; placed by harness RFC-0033 on 2026-09-27",
+      "path": ".github/workflows/notify-site.yml",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Public record of past plans, intentionally not reached from an index",
+      "reason": "前回は token が無く何もしていなかったが、2026-11-14 に SITE_DISPATCH_TOKEN が登録され、いまは働いている。2026-12-27 の実行の直後に、サイト側で repository_dispatch による build が成功している。",
       "action": "none"
     },
     {
-      "path": ".github/workflows/validate.yml, package.json, package-lock.json, scripts/pyproject.toml, scripts/uv.lock, .claude/launch.json, .gitignore",
-      "consumer": "CI / tool-invocation",
-      "reachability": "Validate run green 2026-10-26; package scripts called from CI, skills and launch.json",
+      "path": "scripts/note_daily.sh + scripts/note_daily_prompt.md + docs/note-pipeline.md",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Each config has a live invoker; .gitignore ignores no tracked file",
+      "reason": "無人配信の道具は launchd に未登録で実行 0 回のままだが、前回（2026-11-02）著者が、有効化に備えて残すと決めた。手動運用の現状は note-pipeline.md:10 に書いてあり、誤って動くこともない。判断を変える新しい事実はない。",
       "action": "none"
     },
     {
-      "path": "scripts/ executables, tests and data (devto_crosspost.py, generate_article_index.py, metrics_snapshot.py, note_publish.py, zenn_evidence.py, render_note_assets.sh, tests/, schedule.json, corpus.yml, reading_paths.yml, metrics/snapshots.jsonl, devto_crosspost.log) + docs/publications.json, docs/translation-glossary.json",
-      "consumer": "package.json scripts, publishing skills, devto-translator agent, site deploy.yml",
-      "reachability": "every script and data file has a caller or reader",
+      "path": "package.json / validate.yml / .claude/launch.json / .claude/harness-scope.json / scripts/ の残り",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Live consumers via package.json, publish-article / note-publishing / substack-publishing / article-stocktake and the site build",
+      "reason": "CI・npm script・公開 skill のどれかが呼んでいる。直近の Validate は成功、`npm run check:index` は差分なし、scripts のテストは 164 件すべて通った。",
       "action": "none"
     },
     {
-      "path": ".claude/ settings, refs and skill attachments (settings.json, harness-scope.json, output-styles/zenn-writing.md, refs/schedule-schema.md, writing-ecosystem MAINTENANCE.md / evals / references, note-publishing references, session-theme-mining references / THIRD_PARTY_NOTICES.md)",
-      "consumer": "Claude Code, harness-scope plugin, skills and agents",
-      "reachability": "linked from SKILL.md files, ADR-0015, or read by the plugin",
+      "path": "scripts/schedule.json / corpus.yml / reading_paths.yml / metrics/snapshots.jsonl / docs/publications.json / .claude/refs/schedule-schema.md",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Each file is read by the runtime, a plugin or its owning skill",
+      "reason": "索引の生成、公開 skill、計測、著者のサイトが読む。schedule.json に稿の無い行が数件あるが、投稿済み URL の控えで、索引の生成は slug で引くので害はない。",
       "action": "none"
     },
     {
-      "path": "README.md, README.ja.md, CLAUDE.md, AGENTS.md, CITATION.cff, LICENSE, llms.txt, docs/PUBLICATIONS.md, docs/decision-history/, rfcs/, docs/plans/research/",
-      "consumer": "forge entrypoints / human-navigation",
-      "reachability": "displayed by GitHub or linked from README / llms.txt; PUBLICATIONS.md in sync per check:index",
+      "path": "images/ と figures/",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Entry documents and public records; content freshness belongs to the docs source (context-sync)",
+      "reason": "images/ 直下の画像はすべて公開済みの稿から参照され、covers/ はどれも対応する稿がある。figures/ の図の原本はすべて同名の画像があり、稿が指す画像の欠けも 0 件。",
       "action": "none"
     },
     {
-      "path": "articles/, articles-en/, note/, substack/, images/, figures/, books/.keep",
-      "consumer": "Zenn / Dev.to / note / Substack publishing and the generated index",
-      "reachability": "wired via frontmatter, cover slug convention and figure references (after the retirements above)",
+      "path": "docs/plans/ / docs/decision-history/ / rfcs/",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Remaining published content is reachable; note/substack .html follow the commit-the-render convention",
+      "reason": "過去の計画と決定の公開記録。リンクされていない計画が多いが、当時の記録として置く決まりで、書き換えも削除もしない。",
       "action": "none"
     },
     {
-      "path": "planning/plans/, drafts/, archive/, .notes/, .claude/worktrees/, .playwright-mcp/",
-      "consumer": "private work areas (git-ignored)",
-      "reachability": "ignored by .gitignore; planning/plans defined by harness RFC-0033:7",
+      "path": "README.md / README.ja.md / CITATION.cff / LICENSE / AGENTS.md / docs/PUBLICATIONS.md / books/.keep",
+      "consumer": "-",
       "verdict": "Keep",
-      "reason": "Private stores that never reach the public surface",
+      "reason": "GitHub の入口と生成索引、Zenn CLI の置き場。資産としての役目は生きている。README の記述の古さ（README.md:99 の agent 名）は docs source が扱う。",
       "action": "none"
     }
   ]

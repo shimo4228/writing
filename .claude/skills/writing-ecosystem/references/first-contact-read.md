@@ -15,7 +15,7 @@ Read-only review. Do not edit files (no --write).
 (1) 本文から読み取った意味を、自分の言葉で 1 句。意味が取れなかった語は「取れない」と書く。
 (2) そう読んだ手がかりの文（本文の引用と行番号）。本文に手がかりが無く、自分の知識で意味を補った語は「手がかりなし」と書く。
 この表には、良し悪しの判定と直し案を書かない。
-その後で <repo>/.claude/agents/prose-clarity-reviewer.md の checklist を読み、その形式で報告する。
+その後で <repo>/.claude/skills/writing-ecosystem/references/first-contact-checklist.md の checklist を読み、その形式で報告する。
 加えて、本文から弁護できるカテゴリのすり替え・事実の矛盾・帰属の誤りを挙げる。ヘッジの追加は求めない。日本語で書く。
 ```
 

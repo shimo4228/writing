@@ -30,7 +30,7 @@ Read the article and extract all verifiable factual claims. Classify each:
 | **Code / reference** | 「`src/auth/session.py:42`」「このコマンドの出力は `count: 0`」「`×13 in 11s` と出た」 |
 
 List every claim, including the ones you do not verify. Mark them instead of dropping them:
-- Author's personal experience or opinion → 🔵 PERSONAL
+- Author's opinion, or experience with nothing checkable in it → 🔵 PERSONAL. A date, count or number in the author's own history goes to Local-Source Verification, and a general fact about the outside world is checked like any other claim even when the author said it
 - Claims you treat as common knowledge, and hypotheticals framed as such → ⚪ NOT CHECKED with a one-line reason; the orchestrator decides whether any needs a check
 
 ### 優先度
@@ -61,7 +61,7 @@ For each claim, assign one verdict:
    ACCURATE         attribution) have errors.
 ❌ INACCURATE     — Contradictory evidence from reliable sources.
 ❓ UNVERIFIABLE   — No reliable sources found to confirm or deny.
-🔵 PERSONAL       — Author's experience/opinion. Not subject to fact-checking.
+🔵 PERSONAL       — Author's opinion, or experience with nothing checkable in it.
 ⚪ NOT CHECKED    — Listed but not verified, with the reason.
 ```
 
@@ -189,5 +189,3 @@ source, and never leave a source-to-source contradiction unresolved.
 
 - `review-*` agents（観点別レビュー 5 本）— 構造・確度・説明と証拠・文章と語・規約の判断。code / path / 出力の照合は本 agent が持つ
 - `writing-ecosystem` skill — 出典の本文編入は同 skill の **Citation & Sources Workflow** が所有（本 agent は paste-ready ブロックを返すのみ）
-
-**Your goal:** Surface factual errors before publication, so the author can fix them or the article can be withdrawn. Verify, don't debunk.

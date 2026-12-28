@@ -1,20 +1,22 @@
 {
-  "evaluated_at": "2026-11-02T08:08:01Z",
-  "total_lines": 166,
+  "evaluated_at": "2026-12-28T11:01:45Z",
+  "total_lines": 198,
   "rules": {
     "writing-principles": {
       "path": "<harness>/rules/writing-principles.md",
-      "lines": 30,
+      "lines": 57,
       "verdict": "Keep",
-      "reason": "30 行の執筆の背骨（ADR-0014 Decision 1 の「原理 6 本、30 行以内」をちょうど守る）。main loop と全 reviewer に常駐で届く唯一の価値観の置き場で、editor.md などは「背骨 2」と番号で参照するだけで本文を複製していない。禁止形（総称・比喩ラベルを作らない、証拠台帳を節に割り付けない）はどれも理由を 1 句添えた具体的動作で、機械ゲートが無い。substrate に吸収される性質の内容ではない（著者固有の判断基準）。",
-      "mtime": "2026-11-02T08:05:07Z"
+      "reason": "57 行の執筆の背骨。著者固有の判断基準の唯一の置き場で、reviewer と writing-ecosystem は「背骨 2」のように番号で参照し、本文を写していない。Claude Code の標準機能が代わりに持つ内容でもない。参照先（writing-ecosystem §2d、decision-history 0001・0014）は実在する。ADR-0014 の 30 行の上限は超えているが、0018 がそれを認めたうえで、0017 の行を次の 2 本で確かめるまで残すと決めており、原理 1・2・6・7 の短縮案は意味が変わるとして不採用にしている。今日の改訂を試す前に縮める根拠は無い。",
+      "mtime": "2026-12-28T11:01:45Z",
+      "outcome": "kept"
     },
     "publishing-channels": {
       "path": "<harness>/rules/publishing-channels.md",
-      "lines": 136,
+      "lines": 141,
       "verdict": "Improve",
-      "reason": "channel 値の唯一の常駐置き場として残す価値はあるが、137 行のうち 3 箇所が実物と食い違い、1 箇所が ADR の写しになっている。(a) 57 行目「省略はdraftまたは即時公開だけ」は誤りで、published: true の稿に published_at が無いと generate_article_index.py が ValueError で止まる（zenn-format も required と書く）。(b) 89–93 行目の Zenn DOM の根拠説明は ADR-0012 Decision 7 の写しで、毎セッション読む必要が無い。(c) Material locations の raw AI logs の path は書き手も該当 file も無く、dossier の命名は実物（collect-context 既定）と区切り文字が違う。(d 任意) Project terminology 表は zenn_evidence.py の TERMINOLOGY と二重に持たれ、既に「Anki card」の禁止形が食い違っている。 適用: (a)(b)(c) を適用。(d) 任意は採らず、代替の zenn_evidence.py の Anki card だけ rule に揃えた。",
-      "mtime": "2026-11-02T08:07:28Z"
+      "reason": "channel 値の常駐の正本として残すが、170 行のうち 2 か所が実物と食い違い、約 30 行が skill・agent・決定の記録の写しなので、141 行へ縮める。食い違いは、(a)「Zenn に新しい記事は投稿しない」と書くが 2026-12-20 に著者の指示で新規公開しており例外が書かれていない、(b) note の原文転載を「毎日 09:00」と書くが無人配信は未有効化。写しは、(c) Zenn hub の DOM の説明、(d) Zenn frontmatter と記法、(e) Dev.to の canonical_url と予約コマンド、(f) 図の置き場と道具、(g) 段落の決まりの経緯 4 行、(h) 冒頭と同じ役割分担を並べ直した Related 節。前回の棚卸しの後に 136 行から 170 行へ増えている。",
+      "mtime": "2026-12-28T11:01:45Z",
+      "outcome": "applied"
     }
   }
 }

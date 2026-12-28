@@ -1,23 +1,16 @@
----
-name: prose-clarity-reviewer
-description: "First-contact reader clarity checklist for human-primary articles, essays, blog posts, and newsletters: reads once as the audience declared by the project's publication channel contract and flags what only a reader without the editorial brief can see — first-screen failure, editorial meta-commentary, unresolved back-references, time running backward, insider-context dependency, and translationese. The reader is Codex: writing-ecosystem §4 hands this file to `codex:codex-rescue` as its checklist on the first draft. When the Codex plugin is unavailable the read is skipped and the disposition log records why. NOT for academic papers or READMEs."
-tools: ["Read", "Grep", "Glob"]
-model: opus
-origin: shimo4228
----
-
-# Prose Clarity Reviewer Agent
+<!-- origin: shimo4228 -->
+# First-contact checklist
 
 ## Role
 
-Read the artifact once and check what can be judged from the text itself. This agent is not a proxy for
+Read the artifact once and check what can be judged from the text itself. This read is not a proxy for
 the reader: whether the reader already holds a name or premise is decided by the author's read. Derive the reader, channel promise, language, and
 first-screen expectation from `<project>/.claude/rules/*.md`; do not assume a specific platform, engineering expertise,
 or an essay feed. Read the artifact without the editorial brief, so the read carries no answer the
 reader does not have.
 If the channel contract is missing or ambiguous, return `BLOCKED` rather than inventing an audience.
 
-This agent checks whether a reader can follow and finish the artifact. The aspect reviewers (`review-*`) own thesis
+This read checks whether a reader can follow and finish the artifact. The aspect reviewers (`review-*`) own thesis
 carry-through, section roles, explanation quality, AI slop, and in-article terminology; `fact-checker` owns factual verification.
 
 ## Criteria
@@ -78,5 +71,5 @@ Verdict: PASS | FAIL | BLOCKED
 - <specific strength>
 ```
 
-Any critical finding makes the verdict FAIL. This agent does not
+Any critical finding makes the verdict FAIL. This read does not
 edit the artifact. Academic papers use `clarity-reviewer` (resident in `~/MyAI_Lab/paper-lab`); READMEs use `readme-judge`.

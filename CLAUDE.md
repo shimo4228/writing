@@ -19,7 +19,7 @@ README is a routing page, not an article list. The exhaustive generated index is
 
 Human-primary prose has one entrypoint, resident in this repository:
 `.claude/skills/writing-ecosystem/SKILL.md` (the
-review agents `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` / `prose-clarity-reviewer` /
+review agents `review-structure` / `review-certainty` / `review-explanation` / `review-prose` / `review-conventions` /
 `fact-checker` and the skills `quality-gate` / `session-theme-mining` live in `.claude/` too).
 The author's writing values and principles live only in `.claude/rules/writing-principles.md` (the backbone).
 Platform and repository values live only in `.claude/rules/publishing-channels.md`.
@@ -38,7 +38,7 @@ Claude talks with the author, not article prose. For coding work such as `script
 
 ## Channel and format boundaries
 
-- Zenn: `articles/`; format and syntax are owned by `zenn-format`. No new Zenn articles since 2026-11-21 (author decision); only fixes to published ones
+- Zenn: `articles/`; format and syntax are owned by `zenn-format`. No new Zenn articles since 2026-11-21 (author decision) unless the author asks for one; otherwise only fixes to published ones
 - Dev.to: `articles-en/`; translation method is global `prose-translation`, platform conversion is `devto-translator`
 - note: `note/`（note 初出の JA 正本と、Zenn 記事の原文転載。転載の正本は `articles/`）
 - Substack EN translation: `substack/`
@@ -56,8 +56,8 @@ Drafting stays in the orchestrator. Review and acceptance follow `writing-ecosys
 
 ## Post-publication measurement
 
-`article-stocktake` is project-local instrumentation. It collects and reports reception differences, then
-stops. Human-side reception data lives in `scripts/metrics/snapshots.jsonl`: Zenn views and note
+`article-stocktake` is project-local instrumentation. It runs when the author asks, collects and reports reception
+differences, then stops. Human-side reception data lives in `scripts/metrics/snapshots.jsonl`: Zenn views and note
 impressions / PV / likes are read from each platform's dashboard (`source: zenn_dash` / `note_dash`, one row
 per article plus an `account` row), alongside the older Zenn / Dev.to API rows. Check this file before
 claiming human reception is unmeasured; the row format and collection procedure belong to `article-stocktake`. It does not generate or rank themes and does not call `session-theme-mining` automatically.
@@ -74,7 +74,8 @@ publishing skills below; the schedule.json schema is `.claude/refs/schedule-sche
 5. `npm run validate` and `npm run check:index`
 
 If article, `schedule.json`, or generated-index changes are committed, remind the user to push. An unpushed
-commit does not reach Zenn scheduling or the Dev.to cross-post job.
+commit does not reach Zenn. The Dev.to job posts from the local file, but its images load from GitHub `main`, so push
+before it runs.
 
 ## Public-repository safety
 
