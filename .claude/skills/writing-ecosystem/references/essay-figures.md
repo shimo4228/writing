@@ -51,7 +51,7 @@ rsvg-convert -w 1200 figures/<slug>-<what>.svg -o images/<slug>-<what>.png
 - できた PNG を Read で開き、文字の化け、欠け、はみ出し、重なりが無いか、読む順が説明の順になっているかを見て、
   あれば SVG を直して回し直す
 - 道具は `rsvg-convert`（Homebrew の `librsvg`）
-- 旧版の図（2026-11-15〜11-20）は `scripts/animate_figure.py` で GIF にしていた。SVG に残る `data-step` は描画に影響しない
+- 2026-11-15〜11-20 の図は GIF で、SVG に `data-step` が残る。描画には影響しない
 
 ## 照合してから著者に見せる
 

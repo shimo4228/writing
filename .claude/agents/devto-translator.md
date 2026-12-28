@@ -24,8 +24,7 @@ JP 記事パス（例: `articles/agent-causal-traceability-org-adoption.md`）
 
 1. global `prose-translation` skill を読む
 2. JP 記事を読み込み、構造を把握する（frontmatter, セクション数, コードブロック数）
-3. 翻訳用語集 `docs/translation-glossary.json` を読み込む（`never_translate` は保持）
-4. skill の手順で全文を英訳する。以下は Dev.to 固有の上書き:
+3. skill の手順で全文を英訳する。以下は Dev.to 固有の上書き:
    - **EN 記事には `canonical_url` を設定しない**（言語が異なるため Zenn canonical は無意味）
    - frontmatter: `title` を翻訳し、Dev.to contract が要る `description:`（EN の 1 文、本文の中心命題から）を足す。
      `emoji` / `type` / `published` はそのまま。`topics` は Phase 2 で英語タグへ変換（例: 開発ツール → devtools、チートシート → cheatsheet）
@@ -39,7 +38,7 @@ JP 記事パス（例: `articles/agent-causal-traceability-org-adoption.md`）
      `:::details` をこの liquid tag に変換する）
    - JP 稿末尾の `**この記事の書き方**` 段落は、`writing-ecosystem/references/publication-procedures.md`
      「AI 開示」の EN の型（`**How this was written:**`）で訳し、(1) に英訳も AI が担ったことを足す
-5. `articles-en/{slug}.md` に保存する
+4. `articles-en/{slug}.md` に保存する
 
 ### Phase 1.5: 図の英訳
 

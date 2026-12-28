@@ -18,21 +18,18 @@ shimo4228/writing is defined as a bilingual (Japanese / English) technical conte
 - **Index sources**: `articles/*.md` frontmatter (membership, titles, topics, `published_at` — required for every published article), `scripts/schedule.json` (Dev.to URLs only), `scripts/corpus.yml` (essays, papers, research lines), `scripts/reading_paths.yml` (README curated routes)
 - **Primary topics**: Claude Code, AI agents, LLM engineering, Contemplative AI, ECC
 - **Status**: active and curated by hand; articles are added as they are published, and `docs/PUBLICATIONS.md` is generated, never hand-edited
-- **Toolchain**: Zenn CLI 0.4.5, Python 3.13 run through uv, httpx, python-frontmatter. No prose/markdown linter — textlint/markdownlint/husky/prh were removed 2026-07; only `zenn list:articles` frontmatter validation remains
+- **Toolchain**: Zenn CLI 0.4.5, Python 3.13 run through uv, httpx, python-frontmatter. No prose/markdown linter (removed 2026-07). Deterministic checks: `npm run validate` (Zenn frontmatter), `npm run evidence` (Zenn drafts), `npm run check:index`
 - **Writing agent**: Claude Code
-- **Project skills**: `.claude/skills/` — `zenn-format`, `publish-article`, `substack-publishing`, and `article-stocktake`. `writing-ecosystem`, `quality-gate`, `session-theme-mining`, and `note-publishing` are project-local too.
-- **Project agents**: `.claude/agents/` — `editor`, `essay-reviewer`, `prose-clarity-reviewer`, `fact-checker`, `devto-translator` (article drafting is done directly by the orchestrator, not delegated to a subagent)
+- **Writing harness**: `.claude/` (skills, agents, rules). The procedure lives in `.claude/skills/writing-ecosystem/SKILL.md`; drafting is done directly by the orchestrator, not delegated to a subagent
 - **Global writing assets**: `collect-context`, `headline-craft`, and `prose-translation` (in `~/.claude/skills/`)
-- **Project rules**: `.claude/rules/writing-principles.md` holds the writing backbone (the author's principles); `.claude/rules/publishing-channels.md` declares path, audience, register, review panel, validation, title constraints, and publish handoff per channel
+- **Project rules**: `.claude/rules/writing-principles.md` holds the writing backbone (the author's principles); `.claude/rules/publishing-channels.md` declares path, audience, register, review aspects, validation, title constraints, and publish handoff per channel
 - **Dev.to URL ledger**: `scripts/schedule.json` (posted-URL record; not a membership list — JP membership is `articles/*.md` frontmatter)
 - **Cross-post**: `scripts/devto_crosspost.py` — `schedule <slug> --at "<datetime>"` arms a per-article one-shot launchd job that fires at that datetime, posts to Dev.to, records the URL, and self-removes. The GitHub Actions cron was retired 2026-05; the pipeline was rebuilt as a single file 2026-07
 - **Idea essays**: `note/` holds the Japanese canonical (first published on note since 2026-08), `substack/` the English edition (Substack); earlier essays were Substack-first. `note/` also holds verbatim note reposts of Zenn articles, whose canonical stays in `articles/`. Out of Zenn convention scope; URLs in `docs/PUBLICATIONS.md`
 - **Cover image format**: 1000x420 PNG, placed manually in `images/covers/{slug}.png` (auto-referenced if present)
 - **Pre-commit hooks**: none (husky/lint-staged removed 2026-07)
-- **Publishing cadence**: at least one Zenn article per week (a floor, author decision 2026-10-22; previously 2–3 per week; Tuesday–Wednesday 07:00–09:00 JST preferred)
 - **Voice convention**: Zenn/Dev.to articles use a practical, direct-instruction register, unified across `type: tech` and `type: idea`; note/Substack essays use discovery tone. Existing articles are not retroactively rewritten
-- **Buzz timing window**: Tuesday–Wednesday 07:00–09:00 JST
-- **Discontinued platforms**: Qiita (JP) and Hashnode (EN), retired to reduce cross-platform SEO dilution
+- **Not regular destinations**: Qiita (JP; used only when the author asks, e.g. an Advent Calendar entry in 2026-12) and Hashnode (EN, retired)
 
 ## Research ecosystem
 
@@ -56,7 +53,7 @@ This essay corpus is the human-readable essay surface of a five-line practice ec
 | Everything Claude Code (ECC) | https://github.com/affaan-m/everything-claude-code | Plugin ecosystem discussed across the ECC Journey series |
 | Zenn CLI | https://github.com/zenn-dev/zenn-editor | Preview and article management tool |
 | Dev.to API | https://docs.forem.com/api/ | Cross-post destination for English articles |
-| textlint / markdownlint / prh (removed) | — | The entire prose/markdown lint stack was removed 2026-07 (the ja-technical-writing preset had already been dropped 2026-04-29). Style, formatting, and terminology are now maintained at writing time; only `zenn list:articles` frontmatter validation remains |
+| textlint / markdownlint / prh (removed) | — | The entire prose/markdown lint stack was removed 2026-07 (the ja-technical-writing preset had already been dropped 2026-04-29). Style, formatting, and terminology are now maintained at writing time |
 | Claude Code | https://docs.claude.com/en/docs/claude-code/overview | CLI used for writing, reviewing, and cross-posting |
 | Anthropic Claude | https://www.anthropic.com/ | Model family behind the writing agents |
 | Kimi K2.5 | https://kimi.moonshot.cn/ | Used in multi-model orchestration experiments |
@@ -67,23 +64,23 @@ shimo4228/writing is defined as a GitHub-hosted content repository that produces
 
 ## Who writes the articles in shimo4228/writing?
 
-The human author is Tatsuya Shimomoto, an Oxford Contemplative AI research collaborator who publishes under the Zenn handle `shimo4228`. Drafting is done directly by the Claude Code orchestrator, using project-local `writing-ecosystem`: one central thesis, one causal spine, selected evidence with explicit roles, and an out-of-scope list are approved before drafting. After structural freeze, the project channel editor, `fact-checker`, and a first-contact read run on Codex (the Codex plugin's `codex:codex-rescue`, read-only, using the `prose-clarity-reviewer` checklist) inspect the frozen body while the title is still provisional; title work follows the author's content GO, with `headline-craft` generating candidates and auditing them with a cold read isolated from the body. The author retains final approval before publication.
+The human author is Tatsuya Shimomoto, an Oxford Contemplative AI research collaborator who publishes under the Zenn handle `shimo4228`. Drafting is done directly by the Claude Code orchestrator, using project-local `writing-ecosystem`: the author chooses the direction and says who the piece is for and how that reader should change, and an editorial brief fixes one central thesis, the selected evidence, and what is out of scope. Single-aspect review agents, a fact checker, and a first-contact read by OpenAI's Codex then check the draft; title work follows the author's content GO, with `headline-craft` generating candidates and auditing them with a cold read isolated from the body. The author retains final approval before publication.
 
 ## How are articles cross-posted to Zenn and Dev.to?
 
-Cross-posting is defined as a two-track publication: Zenn uses its native `published_at` frontmatter field for scheduled publishing, while Dev.to receives articles through the Forem REST API. For Zenn, the author sets `published: true` plus `published_at: YYYY-MM-DD HH:MM` (JST) and pushes; registration remains subject to Zenn's per-user posting limits. For Dev.to, each English article is posted by a per-article one-shot launchd job: `scripts/devto_crosspost.py schedule <slug> --at "<datetime [Tz]>"` arms a job that fires at that datetime, posts via the Forem API, records the URL in `schedule.json`, and self-removes. Qiita and Hashnode are not current destinations.
+Cross-posting is defined as a two-track publication: Zenn uses its native `published_at` frontmatter field for scheduled publishing, while Dev.to receives articles through the Forem REST API. For Zenn, the author sets `published: true` plus `published_at: YYYY-MM-DD HH:MM` (JST) and pushes; registration remains subject to Zenn's per-user posting limits. For Dev.to, each English article is posted by a per-article one-shot launchd job: `scripts/devto_crosspost.py schedule <slug> --at "<datetime [Tz]>"` arms a job that fires at that datetime, posts via the Forem API, records the URL in `schedule.json`, and self-removes. Qiita and Hashnode are not regular destinations.
 
 ## What is the Content Integrity principle?
 
-Content Integrity means the author owns the central thesis, claims, and structure. Reception metrics and distribution work may steer what to write, title wording, tags, timing, and language placement, but they may not deform an article's thesis, introduction, headings, or tone. This operational rule lives directly in project-local `writing-ecosystem`; writing-time execution does not consult an ADR or memory record.
+Content Integrity means the author owns the central thesis, claims, and structure. Reception metrics and distribution work may steer what to write, title wording, tags, timing, and language placement, but they may not deform an article's thesis, introduction, headings, or tone. The rule lives in `.claude/rules/writing-principles.md` (the writing backbone).
 
 ## How does the publishing pipeline work?
 
-The publishing pipeline is: optional `session-theme-mining` → author theme selection → optional `collect-context` → approved one-thesis editorial brief → orchestrator draft → (Zenn only) persona-read loop with skill `persona-read-loop` → structural freeze → channel editor + `fact-checker` + first-contact read on Codex (may run on the frozen body before the title is final) → author content GO → `headline-craft` candidates and cold-read audit → author title selection → project-local `quality-gate` reading `.claude/rules/publishing-channels.md` → author GO → project-local publisher. Structural review changes invalidate the brief and any completed title work; copy edits do not. `publish-article` handles Zenn/Dev.to mechanics, `note-publishing` handles note, and `substack-publishing` handles Substack.
+The publishing pipeline is: the author chooses the theme, the reader, and the intended change → editorial brief → orchestrator draft → two-stage review → author content GO → title → `quality-gate` → author publication GO → the publishing skill for the platform. `publish-article` handles Zenn/Dev.to mechanics, `note-publishing` handles note, and `substack-publishing` handles Substack.
 
 ## How are articles reviewed before publishing?
 
-Review is channel-routed, not frontmatter-type-routed. The local publication contract chooses `editor` for practical Zenn/Dev.to channels and `essay-reviewer` for note/Substack essays. `fact-checker` and a first-contact read on Codex (the `prose-clarity-reviewer` checklist; the Claude agent is the fallback when the plugin is unavailable) join the panel for every channel; the Codex read doubles as the cross-model review (ADR-0013). `quality-gate` aggregates their current reports but does not review prose itself.
+Five single-aspect review agents, a fact checker, and a first-contact read by OpenAI's Codex, a different model, check each Japanese draft in two stages; English translations get a lighter pass. No reviewer gives an overall verdict: the author's read-through does. `quality-gate` checks that the reports and dispositions exist and does not review prose itself. Details live in `.claude/skills/writing-ecosystem/SKILL.md`.
 
 ## What does "Build in Public" mean in this repository?
 
@@ -103,7 +100,7 @@ Spelling and wording decisions carried across articles are listed in the 表記 
 
 ## How often are new articles published?
 
-No new Zenn articles have been posted since 2026-11-21 (author decision); published Zenn articles are only corrected. New writing goes to note in Japanese, with English translations on Substack, and Dev.to continues: an English version is posted as soon as it is ready after the author's publication go-ahead. Approved reprints of earlier articles go to note at most one per day at 09:00 JST. Before 2026-11-21 the Zenn floor was one article per week (set on 2026-10-22; 2–3 per week from March 2026, adopted after Zenn announced anti-spam measures against high-frequency AI-generated content). The values are defined in the Cadence and scheduling section of `.claude/rules/publishing-channels.md`.
+Regular Zenn posting stopped on 2026-11-21 (author decision); published Zenn articles are only corrected, apart from articles the author asks for, such as an Advent Calendar entry on 2026-12-20. New writing goes to note in Japanese, with English translations on Substack, and Dev.to continues: an English version is posted as soon as it is ready after the author's publication go-ahead. Approved reprints of earlier articles go to note at most one per day, posted by hand for now. Before 2026-11-21 the Zenn floor was one article per week (set on 2026-10-22; 2–3 per week from March 2026, adopted after Zenn announced anti-spam measures against high-frequency AI-generated content). The values are defined in the Cadence and scheduling section of `.claude/rules/publishing-channels.md`.
 
 ## What license governs the articles?
 
