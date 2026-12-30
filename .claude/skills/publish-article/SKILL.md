@@ -107,8 +107,8 @@ note/Substack essayは`scripts/corpus.yml`へentryを追加してから生成す
 ### 7. Announcement handoff（人間が実行）
 
 公開を確認したら、新規公開1本につき1回、著者が告知する。告知は内容を変えない（ADR-0001の
-配信レイヤー）。告知文の下書きが要れば`social-post`でX / Bluesky / Substack NotesのBuffer下書きに入れてよく、
-予約と公開は著者がBufferの画面で行う。同じ公開物の繰り返し告知、他者の場での宣伝投稿、自動投稿はしない（判断の正本: personal-branding ADR-0005 /
+配信レイヤー）。告知文の案が要れば`sns-post-draft`で書いてよく、
+Bufferへの投入（予約・投稿）は著者の指示があってから行う。同じ公開物の繰り返し告知、他者の場での宣伝投稿、自動投稿はしない（判断の正本: personal-branding ADR-0005 /
 authorship-strategy ADR-0007 第2項の注記）。完了報告に「告知: 著者待ち」と1行残す。
 
 ### 8. Commit and push boundary

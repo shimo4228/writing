@@ -393,7 +393,7 @@ AI が本文を書いた稿は、全 channel で [`references/publication-proced
 ## Related（この flow の外へ route する先）
 
 - `prose-translation` skill — 日英双方向の voice 保持翻訳。一文・一段落の翻訳はこちらだけで足りる
-- `social-post` skill — 記事の告知と著者の断片を X / Bluesky / Substack Notes の Buffer 下書きにする（Voice は SNS register への意図的分岐）
+- `sns-post-draft` skill — 記事の告知と著者の断片を X / Bluesky / Substack Notes の投稿案にする（Voice は SNS register への意図的分岐）
 - `public-comment` skill — 公開 thread への返信
 - `readme-writer` skill — README / repo トップページ（Voice は ですます への意図的分岐）
 - `llms-txt-writer` skill — AI 向けドキュメント（llms.txt / FAQ 等）

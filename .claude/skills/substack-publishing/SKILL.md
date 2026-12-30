@@ -124,7 +124,7 @@ EN 版の初出は Substack、JA 正本は content repo の `note/`（note.com �
 - 原稿の出典セクションは URL / DOI を保持して持ち越す（bilingual なら両言語ミラー）。
 - **research / project repo から cross-link**: その repo の lineage / related-writing 面（例: `docs/inspiration.md`）からミラー記事へリンク（GitHub blob URL 等、その repo の既存リンク方式に合わせる）。spine 本体ではなく companion / derivative として明記する。
 
-公開後の告知と Notes は skill: `social-post`、コメントは skill: `public-comment` が持つ。
+公開後の告知と Notes は skill: `sns-post-draft`、コメントは skill: `public-comment` が持つ。
 
 ## Related
 
